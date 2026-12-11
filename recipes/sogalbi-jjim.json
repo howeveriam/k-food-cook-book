@@ -8,7 +8,7 @@
   "cook_minutes": 105,
   "difficulty": 5,
   "id": "sogalbi-jjim",
-  "illustration": "assets/illust/sogalbi-jjim-hero.png",
+  "illustration": "assets/illust/sogalbi-jjim-hero-v2.png",
   "ingredients": [
     {
       "img": "beef-short-ribs-braise",
@@ -235,12 +235,12 @@
       ],
       "steps": [
         {
-          "img": "assets/illust/steps/sogalbi-step-1-32.png",
+          "img": "assets/illust/steps/sogalbi-jjim-step-1-v2.png",
           "text": "Rinse the short ribs clean in cold water.",
           "video": "assets/video/sogalbi_16x9/sogalbi-step-1.mp4"
         },
         {
-          "img": "assets/illust/steps/sogalbi-step-2-v5.png",
+          "img": "assets/illust/steps/sogalbi-jjim-step-2-v2.png",
           "text": "Place the rinsed ribs in a large pot, pour in enough water to cover them, and bring to a boil.",
           "video": "assets/video/sogalbi_16x9/sogalbi-step-2.mp4"
         },
@@ -287,19 +287,19 @@
           "video": "assets/video/sogalbi_16x9/sogalbi-step-10.mp4"
         },
         {
-          "img": "assets/illust/steps/sogalbi-step-11.png",
+          "img": "assets/illust/steps/sogalbi-jjim-step-11-v2.png",
           "text": "Add the carrot and cook for 10 minutes.",
           "timer_minutes": 10,
           "video": "assets/video/sogalbi_16x9/sogalbi-step-11.mp4"
         },
         {
-          "img": "assets/illust/steps/sogalbi-step-12.png",
+          "img": "assets/illust/steps/sogalbi-jjim-step-12-v2.png",
           "text": "Add the mushrooms and cook for 10 minutes.",
           "timer_minutes": 10,
           "video": "assets/video/sogalbi_16x9/sogalbi-step-12.mp4"
         },
         {
-          "img": "assets/illust/steps/sogalbi-step-13.png",
+          "img": "assets/illust/steps/sogalbi-jjim-step-13-v2.png",
           "text": "Add the onion and cook for 5 more minutes.",
           "timer_minutes": 5,
           "video": "assets/video/sogalbi_16x9/sogalbi-step-13.mp4"
