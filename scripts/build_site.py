@@ -27,7 +27,7 @@ ICONS = ROOT / "design-spec" / "icons"
 ING_ORIGINALS = ROOT / "assets" / "illust" / "ingredients" / "codex"
 
 HERO_WIDTHS = (660, 1080)      # 1:1
-STEP_WIDTHS = (660, 1080)      # 3:2
+STEP_WIDTHS = (660, 1080)      # 정사각 (2026-12-11 주인님 결정)
 ING_SIZE = 160                 # 48px 원을 3배 화면까지 선명하게
 VERSION_RE = re.compile(r"-v\d+$")
 
@@ -163,17 +163,13 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
 
     # 대표 그림과 단계 그림: 이 요리에만 쓰는 그림이라 요리 폴더에 둔다.
     hero_src = ROOT / recipe["illustration"]
-    hero_square = not ratio_off(hero_src, 1, 1)
-    if not hero_square:
-        # 주인님 규칙(2026-12-11): 자르지 않고 짧은 쪽에 흰 여백을 더해 정사각으로
-        RATIO_WARNINGS.append(f"{rid}: 대표 그림이 정사각이 아니라 흰 여백을 붙였습니다 ({hero_src.name}).")
+    if ratio_off(hero_src, 1, 1):
+        # 주인님 규칙(2026-12-11): 대표 그림은 흰 여백 처리 금지. 정사각이 아니면 알려서 다시 그리게 한다.
+        RATIO_WARNINGS.append(f"{rid}: 대표 그림이 정사각이 아니라 가운데만 보입니다 ({hero_src.name}). 정사각으로 다시 그려야 합니다.")
     hero = {}
     for w in HERO_WIDTHS:
         out = rdir / f"hero-{w}.webp"
-        if hero_square:
-            cover(hero_src, out, w, w, 82)
-        else:
-            pad_white(hero_src, out, w, w, 82)
+        cover(hero_src, out, w, w, 82)
         hero[w] = f"recipes/{rid}/{hashed(out)}"
     steps_img = []
     for i, s in enumerate(T["steps"]):
@@ -181,12 +177,13 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
         for w in STEP_WIDTHS:
             out = rdir / f"step-{i + 1}-{w}.webp"
             src = ROOT / s["img"]
-            if ratio_off(src, 3, 2):
-                pad_white(src, out, w, w * 2 // 3, 80)
+            # 주인님 규칙(2026-12-11): 스텝 틀은 정사각. 정사각이 아니면 짧은 쪽에 흰 여백을 더한다.
+            if ratio_off(src, 1, 1):
+                pad_white(src, out, w, w, 80)
                 if w == STEP_WIDTHS[0]:
-                    RATIO_WARNINGS.append(f"{rid}: 스텝 {i + 1} 그림이 3:2가 아니라 흰 여백을 붙였습니다 ({src.name}).")
+                    RATIO_WARNINGS.append(f"{rid}: 스텝 {i + 1} 그림이 정사각이 아니라 흰 여백을 붙였습니다 ({src.name}).")
             else:
-                cover(src, out, w, w * 2 // 3, 80)
+                cover(src, out, w, w, 80)
             urls[w] = f"recipes/{rid}/{hashed(out)}"
         steps_img.append(urls)
 
@@ -242,7 +239,7 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
         step_html.append(
             f'<div class="step"><div class="s-label">Step {i + 1}</div>'
             f'<div class="step-imgwrap"><img src="{u[STEP_WIDTHS[0]]}" srcset="{srcset(u)}" '
-            f'sizes="(min-width:600px) 536px, calc(100vw - 48px)" width="660" height="440" '
+            f'sizes="(min-width:600px) 536px, calc(100vw - 48px)" width="660" height="660" '
             f'loading="lazy" decoding="async" alt="Step {i + 1}">{badge}</div>'
             f"<p>{esc(s['text'])}</p></div>"
         )
