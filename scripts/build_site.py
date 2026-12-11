@@ -181,7 +181,7 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
     # 주인님 규칙(2026-12-11): 틀은 대표 정사각, 스텝 3:2. 그림은 자르지 않고 틀 안에 통째로 넣는다
     # (높이 기준으로 채우고 남는 좌우는 비워 둠). 틀과 비율이 다르면 알려 준다.
     if ratio_off(hero_src, 1, 1):
-        RATIO_WARNINGS.append(f"{rid}: 대표 그림이 정사각이 아니라 틀 안에 빈 곳이 생깁니다 ({hero_src.name}).")
+        RATIO_WARNINGS.append(f"{rid}: 대표 그림이 정사각이 아니라 정사각 틀 높이에 맞추면서 양옆이 잘립니다 ({hero_src.name}).")
     hero = {}
     for w in HERO_WIDTHS:
         out = rdir / f"hero-{w}.webp"
