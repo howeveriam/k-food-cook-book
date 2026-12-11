@@ -143,6 +143,9 @@ def build_ingredient(slug: str, site: pathlib.Path, registry: dict):
     return web
 
 
+SHARED = {}
+
+
 def copy_shared(site: pathlib.Path):
     a = site / "assets"
     (a / "fonts").mkdir(parents=True, exist_ok=True)
@@ -153,6 +156,8 @@ def copy_shared(site: pathlib.Path):
     js = (SRC / "recipe.js").read_text().replace(
         "__ICON_CLOCK_JS__", "'" + clock.replace("'", "\\'") + "'")
     (a / "recipe.js").write_text(js)
+    # CSS·JS도 내용이 바뀌면 이름이 바뀌게 (예전 파일이 브라우저에 남아 안 바뀐 것처럼 보이는 문제 방지)
+    return {"css": hashed(a / "site.css"), "js": hashed(a / "recipe.js")}
 
 
 def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) -> pathlib.Path:
@@ -258,11 +263,12 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
     head = (
         '<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>\n'
         '<link rel="preload" href="assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>\n'
-        '<link rel="stylesheet" href="assets/site.css">'
+        f'<link rel="stylesheet" href="assets/{SHARED["css"]}">'
     )
     subs.update({
         "__HEAD_ASSETS__": head,
         "__ASSET_BASE__": "assets/",
+        "__RECIPE_JS__": "assets/" + SHARED["js"],
         "__HERO__": f'{hero[HERO_WIDTHS[0]]}" srcset="{srcset(hero)}" '
                     f'sizes="(min-width:600px) 536px, calc(100vw - 48px)" width="660" height="660" fetchpriority="high',
         "__HERO_ALT__": attr(T["title"]),
@@ -312,7 +318,7 @@ def main():
     site.mkdir(parents=True, exist_ok=True)
     reg_path = site / "assets" / "ingredients" / "index.json"
     registry = json.loads(reg_path.read_text()) if reg_path.exists() else {}
-    copy_shared(site)
+    SHARED.update(copy_shared(site))
     for rp in a.recipes:
         rp = pathlib.Path(rp)
         for p in check_about_preview(rp):
