@@ -27,7 +27,7 @@ ICONS = ROOT / "design-spec" / "icons"
 ING_ORIGINALS = ROOT / "assets" / "illust" / "ingredients" / "codex"
 
 HERO_WIDTHS = (660, 1080)      # 1:1
-STEP_WIDTHS = (660, 1080)      # 정사각 (2026-12-11 주인님 결정)
+STEP_WIDTHS = (660, 1080)      # 틀 3:2, 그림은 비율 그대로
 ING_SIZE = 160                 # 48px 원을 3배 화면까지 선명하게
 VERSION_RE = re.compile(r"-v\d+$")
 
@@ -103,6 +103,16 @@ def pad_white(src: pathlib.Path, out: pathlib.Path, tw: int, th: int, q: int):
     save_webp(canvas, out, q)
 
 
+def keep(src: pathlib.Path, out: pathlib.Path, tw: int, q: int):
+    """그림을 자르지도 여백을 붙이지도 않고 비율 그대로 폭만 줄인다.
+    틀에 맞추는 일은 CSS(object-fit:contain, 높이 기준 채움)가 한다. (주인님 규칙 2026-12-11)"""
+    if fresh(out, src):
+        return
+    im = Image.open(src).convert("RGB")
+    im = im.resize((tw, round(im.height * tw / im.width)), Image.LANCZOS)
+    save_webp(im, out, q)
+
+
 def cover(src: pathlib.Path, out: pathlib.Path, tw: int, th: int, q: int):
     if fresh(out, src):
         return
@@ -168,27 +178,24 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
 
     # 대표 그림과 단계 그림: 이 요리에만 쓰는 그림이라 요리 폴더에 둔다.
     hero_src = ROOT / recipe["illustration"]
+    # 주인님 규칙(2026-12-11): 틀은 대표 정사각, 스텝 3:2. 그림은 자르지 않고 틀 안에 통째로 넣는다
+    # (높이 기준으로 채우고 남는 좌우는 비워 둠). 틀과 비율이 다르면 알려 준다.
     if ratio_off(hero_src, 1, 1):
-        # 주인님 규칙(2026-12-11): 대표 그림은 흰 여백 처리 금지. 정사각이 아니면 알려서 다시 그리게 한다.
-        RATIO_WARNINGS.append(f"{rid}: 대표 그림이 정사각이 아니라 가운데만 보입니다 ({hero_src.name}). 정사각으로 다시 그려야 합니다.")
+        RATIO_WARNINGS.append(f"{rid}: 대표 그림이 정사각이 아니라 틀 안에 빈 곳이 생깁니다 ({hero_src.name}).")
     hero = {}
     for w in HERO_WIDTHS:
         out = rdir / f"hero-{w}.webp"
-        cover(hero_src, out, w, w, 82)
+        keep(hero_src, out, w, 82)
         hero[w] = f"recipes/{rid}/{hashed(out)}"
     steps_img = []
     for i, s in enumerate(T["steps"]):
         urls = {}
+        src = ROOT / s["img"]
+        if ratio_off(src, 3, 2):
+            RATIO_WARNINGS.append(f"{rid}: 스텝 {i + 1} 그림이 3:2가 아니라 틀 좌우나 위아래가 빕니다 ({src.name}).")
         for w in STEP_WIDTHS:
             out = rdir / f"step-{i + 1}-{w}.webp"
-            src = ROOT / s["img"]
-            # 주인님 규칙(2026-12-11): 스텝 틀은 정사각. 정사각이 아니면 짧은 쪽에 흰 여백을 더한다.
-            if ratio_off(src, 1, 1):
-                pad_white(src, out, w, w, 80)
-                if w == STEP_WIDTHS[0]:
-                    RATIO_WARNINGS.append(f"{rid}: 스텝 {i + 1} 그림이 정사각이 아니라 흰 여백을 붙였습니다 ({src.name}).")
-            else:
-                cover(src, out, w, w, 80)
+            keep(src, out, w, 80)
             urls[w] = f"recipes/{rid}/{hashed(out)}"
         steps_img.append(urls)
 
@@ -244,7 +251,7 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
         step_html.append(
             f'<div class="step"><div class="s-label">Step {i + 1}</div>'
             f'<div class="step-imgwrap"><img src="{u[STEP_WIDTHS[0]]}" srcset="{srcset(u)}" '
-            f'sizes="(min-width:600px) 536px, calc(100vw - 48px)" width="660" height="660" '
+            f'sizes="(min-width:600px) 536px, calc(100vw - 48px)" width="660" height="440" '
             f'loading="lazy" decoding="async" alt="Step {i + 1}">{badge}</div>'
             f"<p>{esc(s['text'])}</p></div>"
         )
