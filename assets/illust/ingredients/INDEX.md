@@ -56,3 +56,7 @@
 | kkwari-pepper | Kkwari peppers | 꽈리고추 | sogalbi-jjim |
 | red-chili | Red chili peppers | 홍고추 | sogalbi-jjim |
 | brown-sugar | Brown sugar (hwang-seoltang) | 황설탕 | sogalbi-jjim |
+| instant-ramen | Instant ramen | 라면 | rabokki |
+| rice-cake-wheat | Wheat rice cakes (tteokbokki tteok) | 밀떡 | rabokki |
+| fish-cake-sheet | Fish cake sheets | 사각 어묵 | rabokki |
+| green-onion | Green onion | 대파 | rabokki |

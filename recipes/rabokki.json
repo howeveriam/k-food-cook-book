@@ -1,0 +1,172 @@
+{
+  "id": "rabokki",
+  "category": "mains",
+  "illustration": "assets/illust/rabokki-hero.png",
+  "base_servings": 2,
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "rest_minutes": 0,
+  "difficulty": 1.5,
+  "tags": [
+    "Ramen meets tteokbokki",
+    "Chewy & springy",
+    "Korean snack-bar classic",
+    "15-minute meal"
+  ],
+  "about_dish": {
+    "preview": "Rabokki is tteokbokki with a pack of instant ramen tossed in, the way Korean snack bars serve it.",
+    "full": "Rabokki is tteokbokki with a pack of instant ramen tossed in, the way Korean snack bars serve it. Chewy rice cakes and springy noodles share one glossy, sweet-spicy gochujang sauce. The shortcut that makes it taste like the snack bar: half of the ramen's own seasoning packet goes into the broth."
+  },
+  "nutrition": {
+    "kcal": 520,
+    "fat_g": 10,
+    "carbs_g": 95,
+    "protein_g": 12
+  },
+  "source": {
+    "inspired_by": "Ryu Soo-young's snack-bar rabokki (KBS2 Pyeonstorang, episode 188, aired 2023-08-11); trending YouTube Short shared by Jade on 2026-12-11",
+    "links": [
+      "https://www.topstarnews.net/news/articleView.html?idxno=15381096",
+      "https://www.10000recipe.com/recipe/7031441"
+    ],
+    "picked": "2026-12-11"
+  },
+  "ingredients": [
+    {
+      "quantity": 1,
+      "unit": "pack",
+      "name": {
+        "en": "Instant ramen (mild, e.g. Jin Ramen)",
+        "kr": "라면"
+      },
+      "note": {
+        "en": "you'll use only half the seasoning packet"
+      },
+      "img": "instant-ramen"
+    },
+    {
+      "quantity": 1,
+      "unit": "cup",
+      "name": {
+        "en": "Wheat rice cakes (mil-tteok)",
+        "kr": "밀떡"
+      },
+      "note": {
+        "en": "about 5 oz, more or less to taste"
+      },
+      "img": "rice-cake-wheat"
+    },
+    {
+      "quantity": 2,
+      "unit": "sheets",
+      "name": {
+        "en": "Korean fish cake (eomuk)",
+        "kr": "사각어묵"
+      },
+      "img": "fish-cake-sheet"
+    },
+    {
+      "quantity": 1,
+      "unit": "stalk",
+      "name": {
+        "en": "Green onion",
+        "kr": "대파"
+      },
+      "img": "green-onion"
+    },
+    {
+      "quantity": 3,
+      "unit": "cups",
+      "name": {
+        "en": "Water",
+        "kr": "물"
+      },
+      "note": {
+        "en": "700 ml"
+      },
+      "img": "water"
+    },
+    {
+      "quantity": 1,
+      "unit": "tbsp",
+      "name": {
+        "en": "Gochujang (red chili paste)",
+        "kr": "고추장"
+      },
+      "note": {
+        "en": "heaped"
+      },
+      "img": "gochujang"
+    },
+    {
+      "quantity": 1.5,
+      "unit": "tbsp",
+      "name": {
+        "en": "Sugar",
+        "kr": "설탕"
+      },
+      "img": "sugar"
+    },
+    {
+      "quantity": 1,
+      "unit": "tbsp",
+      "name": {
+        "en": "Soy sauce",
+        "kr": "간장"
+      },
+      "img": "soy-sauce"
+    },
+    {
+      "quantity": 0.5,
+      "unit": "tbsp",
+      "name": {
+        "en": "Chili flakes (gochugaru)",
+        "kr": "고춧가루"
+      },
+      "note": {
+        "en": "optional, up to 1 tbsp for more heat"
+      },
+      "img": "chili-flakes"
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Rabokki",
+      "title_sub": "라볶이 · Ramen Tteokbokki",
+      "story": "Rabokki is what I make when I want snack-bar food at home in fifteen minutes. My first try tasted flat because I built the sauce from scratch and skipped the ramen packet. Now I stir half the seasoning packet into the broth, and that one spoonful is the snack-bar taste I was missing.",
+      "steps": [
+        {
+          "text": "Split the green onion {green-onion} lengthwise once, then cut it into 1.5–2 inch pieces. Cut the fish cake {fish-cake-sheet} into bite-size triangles.",
+          "img": "assets/illust/steps/rabokki-step-1.png"
+        },
+        {
+          "text": "Put the green onion {green-onion} and the water {water} in a wide, shallow pan and bring to a boil over medium heat.",
+          "img": "assets/illust/steps/rabokki-step-2.png"
+        },
+        {
+          "text": "Stir in the ramen seasoning {amt:0.5:packet}, sugar {sugar}, soy sauce {soy-sauce} and gochujang {gochujang}. Taste the broth and add a little more soy sauce or gochujang if it's mild.",
+          "img": "assets/illust/steps/rabokki-step-3.png"
+        },
+        {
+          "text": "When the broth is boiling hard, add the fish cake {fish-cake-sheet}.",
+          "img": "assets/illust/steps/rabokki-step-4.png"
+        },
+        {
+          "text": "Add the rice cakes {rice-cake-wheat}, plus the chili flakes {chili-flakes} if you like it spicy, and simmer for 3 minutes until the rice cakes soften and puff up.",
+          "timer_minutes": 3,
+          "img": "assets/illust/steps/rabokki-step-5.png"
+        },
+        {
+          "text": "Add the ramen noodles {instant-ramen} and cook for about 3 minutes, until the noodles are chewy and the sauce turns thick and glossy. Serve right away.",
+          "timer_minutes": 3,
+          "img": "assets/illust/steps/rabokki-step-6.png"
+        }
+      ],
+      "mistakes": [
+        "Using the whole seasoning packet. The gochujang and soy sauce already bring salt, so a full packet makes it too salty. Half is plenty.",
+        "Adding the noodles with the rice cakes. Rice cakes need a head start; the noodles go in last and only need about 3 minutes.",
+        "Letting it sit before serving. The noodles keep drinking the sauce, so a few minutes on the stove turns it dry and soft. Eat it straight from the pan."
+      ]
+    }
+  }
+}

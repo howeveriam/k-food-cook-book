@@ -43,6 +43,10 @@
   "original": "assets/illust/ingredients/codex/doenjang.png",
   "web": "assets/ingredients/web/doenjang.e3c6f8ee.webp"
  },
+ "fish-cake-sheet": {
+  "original": "assets/illust/ingredients/codex/fish-cake-sheet.png",
+  "web": "assets/ingredients/web/fish-cake-sheet.d0a313d3.webp"
+ },
  "garlic": {
   "original": "assets/illust/ingredients/codex/garlic.png",
   "web": "assets/ingredients/web/garlic.5796ce1a.webp"
@@ -63,6 +67,10 @@
   "original": "assets/illust/ingredients/codex/gochujang.png",
   "web": "assets/ingredients/web/gochujang.d987b2d2.webp"
  },
+ "green-onion": {
+  "original": "assets/illust/ingredients/codex/green-onion.png",
+  "web": "assets/ingredients/web/green-onion.c6e2695e.webp"
+ },
  "green-onion-chopped": {
   "original": "assets/illust/ingredients/codex/green-onion-chopped.png",
   "web": "assets/ingredients/web/green-onion-chopped.8268e358.webp"
@@ -74,6 +82,10 @@
  "green-onion-white": {
   "original": "assets/illust/ingredients/codex/green-onion-white.png",
   "web": "assets/ingredients/web/green-onion-white.5971f586.webp"
+ },
+ "instant-ramen": {
+  "original": "assets/illust/ingredients/codex/instant-ramen.png",
+  "web": "assets/ingredients/web/instant-ramen.67e65081.webp"
  },
  "kkwari-pepper": {
   "original": "assets/illust/ingredients/codex/kkwari-pepper.png",
@@ -114,6 +126,10 @@
  "red-chili": {
   "original": "assets/illust/ingredients/codex/red-chili.png",
   "web": "assets/ingredients/web/red-chili.089786b3.webp"
+ },
+ "rice-cake-wheat": {
+  "original": "assets/illust/ingredients/codex/rice-cake-wheat.png",
+  "web": "assets/ingredients/web/rice-cake-wheat.750097df.webp"
  },
  "sesame-oil": {
   "original": "assets/illust/ingredients/codex/sesame-oil.png",
