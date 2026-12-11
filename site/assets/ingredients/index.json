@@ -1,0 +1,78 @@
+{
+ "beef-short-ribs-braise": {
+  "original": "assets/illust/ingredients/codex/beef-short-ribs-braise.png",
+  "web": "assets/ingredients/web/beef-short-ribs-braise.7dc3817e.webp"
+ },
+ "black-pepper": {
+  "original": "assets/illust/ingredients/codex/black-pepper.png",
+  "web": "assets/ingredients/web/black-pepper.c8128e12.webp"
+ },
+ "brown-sugar": {
+  "original": "assets/illust/ingredients/codex/brown-sugar.png",
+  "web": "assets/ingredients/web/brown-sugar.70246d48.webp"
+ },
+ "carrot": {
+  "original": "assets/illust/ingredients/codex/carrot.png",
+  "web": "assets/ingredients/web/carrot.46c53397.webp"
+ },
+ "cheongyang-chili": {
+  "original": "assets/illust/ingredients/codex/cheongyang-chili.png",
+  "web": "assets/ingredients/web/cheongyang-chili.4dfb6acd.webp"
+ },
+ "cooking-wine": {
+  "original": "assets/illust/ingredients/codex/cooking-wine.png",
+  "web": "assets/ingredients/web/cooking-wine.fa762624.webp"
+ },
+ "garlic-minced": {
+  "original": "assets/illust/ingredients/codex/garlic-minced.png",
+  "web": "assets/ingredients/web/garlic-minced.c8d91ec3.webp"
+ },
+ "ginger-minced": {
+  "original": "assets/illust/ingredients/codex/ginger-minced.png",
+  "web": "assets/ingredients/web/ginger-minced.fca7b6bb.webp"
+ },
+ "green-onion-chopped": {
+  "original": "assets/illust/ingredients/codex/green-onion-chopped.png",
+  "web": "assets/ingredients/web/green-onion-chopped.8268e358.webp"
+ },
+ "green-onion-white": {
+  "original": "assets/illust/ingredients/codex/green-onion-white.png",
+  "web": "assets/ingredients/web/green-onion-white.5971f586.webp"
+ },
+ "kkwari-pepper": {
+  "original": "assets/illust/ingredients/codex/kkwari-pepper.png",
+  "web": "assets/ingredients/web/kkwari-pepper.6bb8313e.webp"
+ },
+ "korean-radish": {
+  "original": "assets/illust/ingredients/codex/korean-radish.png",
+  "web": "assets/ingredients/web/korean-radish.56a3afe5.webp"
+ },
+ "pine-mushroom": {
+  "original": "assets/illust/ingredients/codex/pine-mushroom.png",
+  "web": "assets/ingredients/web/pine-mushroom.bb42726a.webp"
+ },
+ "red-chili": {
+  "original": "assets/illust/ingredients/codex/red-chili.png",
+  "web": "assets/ingredients/web/red-chili.089786b3.webp"
+ },
+ "sesame-oil": {
+  "original": "assets/illust/ingredients/codex/sesame-oil.png",
+  "web": "assets/ingredients/web/sesame-oil.5314db63.webp"
+ },
+ "shiitake": {
+  "original": "assets/illust/ingredients/codex/shiitake-v3.png",
+  "web": "assets/ingredients/web/shiitake.6008b975.webp"
+ },
+ "soy-sauce": {
+  "original": "assets/illust/ingredients/codex/soy-sauce.png",
+  "web": "assets/ingredients/web/soy-sauce.190f6016.webp"
+ },
+ "water": {
+  "original": "assets/illust/ingredients/codex/water.png",
+  "web": "assets/ingredients/web/water.3348bf95.webp"
+ },
+ "yellow-onion": {
+  "original": "assets/illust/ingredients/codex/yellow-onion.png",
+  "web": "assets/ingredients/web/yellow-onion.bf524ead.webp"
+ }
+}
