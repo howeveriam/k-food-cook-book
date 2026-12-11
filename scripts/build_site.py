@@ -71,6 +71,27 @@ def save_webp(im: Image.Image, out: pathlib.Path, q: int):
     im.convert("RGB").save(out, "WEBP", quality=q, method=6)
 
 
+RATIO_WARNINGS = []
+
+
+def ratio_off(src: pathlib.Path, tw: int, th: int) -> bool:
+    with Image.open(src) as im:
+        return abs(im.width / im.height - tw / th) > 0.01
+
+
+def pad_white(src: pathlib.Path, out: pathlib.Path, tw: int, th: int, q: int):
+    """스텝 그림 비율이 3:2가 아니면 자르지 않고 흰 여백을 붙여 맞춘다.
+    (Muse 규칙: 스텝은 순백 배경, 사후 크롭 대신 사전 패딩)"""
+    if fresh(out, src):
+        return
+    im = Image.open(src).convert("RGB")
+    s = min(tw / im.width, th / im.height)
+    im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+    canvas = Image.new("RGB", (tw, th), (255, 255, 255))
+    canvas.paste(im, ((tw - im.width) // 2, (th - im.height) // 2))
+    save_webp(canvas, out, q)
+
+
 def cover(src: pathlib.Path, out: pathlib.Path, tw: int, th: int, q: int):
     if fresh(out, src):
         return
@@ -98,6 +119,8 @@ def build_ingredient(slug: str, site: pathlib.Path, registry: dict):
             f"재료 '{key}'의 원본이 두 개입니다: {prev['original']} / {src.relative_to(ROOT)}. "
             "어느 판을 쓸지 정해 주세요."
         )
+    if ratio_off(src, 1, 1):
+        RATIO_WARNINGS.append(f"재료 '{key}' 그림이 1:1이 아닙니다 ({src.name}).")
     out = site / "assets" / "ingredients" / "web" / f"{key}.webp"
     if not fresh(out, src):
         im = Image.open(src).convert("RGB").resize((ING_SIZE, ING_SIZE), Image.LANCZOS)
@@ -126,6 +149,8 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
 
     # 대표 그림과 단계 그림: 이 요리에만 쓰는 그림이라 요리 폴더에 둔다.
     hero_src = ROOT / recipe["illustration"]
+    if ratio_off(hero_src, 1, 1):
+        RATIO_WARNINGS.append(f"{rid}: 대표 그림이 1:1이 아니라 좌우나 위아래가 잘립니다 ({hero_src.name}). 1:1로 다시 그려야 합니다.")
     hero = {}
     for w in HERO_WIDTHS:
         out = rdir / f"hero-{w}.webp"
@@ -136,7 +161,13 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
         urls = {}
         for w in STEP_WIDTHS:
             out = rdir / f"step-{i + 1}-{w}.webp"
-            cover(ROOT / s["img"], out, w, w * 2 // 3, 80)
+            src = ROOT / s["img"]
+            if ratio_off(src, 3, 2):
+                pad_white(src, out, w, w * 2 // 3, 80)
+                if w == STEP_WIDTHS[0]:
+                    RATIO_WARNINGS.append(f"{rid}: 스텝 {i + 1} 그림이 3:2가 아니라 흰 여백을 붙였습니다 ({src.name}).")
+            else:
+                cover(src, out, w, w * 2 // 3, 80)
             urls[w] = f"recipes/{rid}/step-{i + 1}-{w}.webp"
         steps_img.append(urls)
 
@@ -272,6 +303,8 @@ def main():
             print(f"[확인 필요] {rp.name}: {p}")
         out = build_recipe(rp, site, registry)
         print(f"built {out} ({out.stat().st_size // 1024} KB)")
+    for w in RATIO_WARNINGS:
+        print("[확인 필요] " + w)
     reg_path.parent.mkdir(parents=True, exist_ok=True)
     reg_path.write_text(json.dumps(dict(sorted(registry.items())), ensure_ascii=False, indent=1) + "\n")
 
