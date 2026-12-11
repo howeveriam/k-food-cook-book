@@ -143,7 +143,7 @@
       ],
       "steps": [
         {
-          "text": "Make the braising liquid: pour the water into a large pot and add everything else — onion, green onion roots, garlic, ginger, bay leaves, sugar, doenjang, soy sauce, and corn syrup. Stir well until the doenjang, sugar, and syrup are fully dissolved.",
+          "text": "Make the braising liquid: pour the water {water} into a large pot and add everything else — onion {yellow-onion}, green onion roots {green-onion-roots}, garlic {garlic}, ginger {ginger}, bay leaves {bay-leaves}, sugar {sugar}, doenjang {doenjang}, soy sauce {soy-sauce}, and corn syrup {corn-syrup}. Stir well until the doenjang, sugar, and syrup are fully dissolved.",
           "img": "assets/illust/steps/step-1.png"
         },
         {
@@ -151,7 +151,7 @@
           "img": "assets/illust/steps/step-2.png"
         },
         {
-          "text": "While it heats, rinse the pork chunks and pat them completely dry with paper towels. Dry surface, good sear — this matters.",
+          "text": "While it heats, rinse the pork chunks {pork-belly} and pat them completely dry with paper towels. Dry surface, good sear — this matters.",
           "img": "assets/illust/steps/step-3.png"
         },
         {

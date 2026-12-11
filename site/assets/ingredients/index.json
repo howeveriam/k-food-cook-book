@@ -1,4 +1,12 @@
 {
+ "baby-octopus": {
+  "original": "assets/illust/ingredients/codex/baby-octopus.png",
+  "web": "assets/ingredients/web/baby-octopus.5a22f3a5.webp"
+ },
+ "bay-leaves": {
+  "original": "assets/illust/ingredients/codex/bay-leaves.png",
+  "web": "assets/ingredients/web/bay-leaves.d6825b12.webp"
+ },
  "beef-short-ribs-braise": {
   "original": "assets/illust/ingredients/codex/beef-short-ribs-braise.png",
   "web": "assets/ingredients/web/beef-short-ribs-braise.7dc3817e.webp"
@@ -19,21 +27,49 @@
   "original": "assets/illust/ingredients/codex/cheongyang-chili.png",
   "web": "assets/ingredients/web/cheongyang-chili.4dfb6acd.webp"
  },
+ "chili-flakes": {
+  "original": "assets/illust/ingredients/codex/chili-flakes.png",
+  "web": "assets/ingredients/web/chili-flakes.0700c756.webp"
+ },
  "cooking-wine": {
   "original": "assets/illust/ingredients/codex/cooking-wine.png",
   "web": "assets/ingredients/web/cooking-wine.fa762624.webp"
+ },
+ "corn-syrup": {
+  "original": "assets/illust/ingredients/codex/corn-syrup.png",
+  "web": "assets/ingredients/web/corn-syrup.dccd246e.webp"
+ },
+ "doenjang": {
+  "original": "assets/illust/ingredients/codex/doenjang.png",
+  "web": "assets/ingredients/web/doenjang.e3c6f8ee.webp"
+ },
+ "garlic": {
+  "original": "assets/illust/ingredients/codex/garlic.png",
+  "web": "assets/ingredients/web/garlic.5796ce1a.webp"
  },
  "garlic-minced": {
   "original": "assets/illust/ingredients/codex/garlic-minced.png",
   "web": "assets/ingredients/web/garlic-minced.c8d91ec3.webp"
  },
+ "ginger": {
+  "original": "assets/illust/ingredients/codex/ginger.png",
+  "web": "assets/ingredients/web/ginger.2e040d88.webp"
+ },
  "ginger-minced": {
   "original": "assets/illust/ingredients/codex/ginger-minced.png",
   "web": "assets/ingredients/web/ginger-minced.fca7b6bb.webp"
  },
+ "gochujang": {
+  "original": "assets/illust/ingredients/codex/gochujang.png",
+  "web": "assets/ingredients/web/gochujang.d987b2d2.webp"
+ },
  "green-onion-chopped": {
   "original": "assets/illust/ingredients/codex/green-onion-chopped.png",
   "web": "assets/ingredients/web/green-onion-chopped.8268e358.webp"
+ },
+ "green-onion-roots": {
+  "original": "assets/illust/ingredients/codex/green-onion-roots.png",
+  "web": "assets/ingredients/web/green-onion-roots.368612bf.webp"
  },
  "green-onion-white": {
   "original": "assets/illust/ingredients/codex/green-onion-white.png",
@@ -47,9 +83,33 @@
   "original": "assets/illust/ingredients/codex/korean-radish.png",
   "web": "assets/ingredients/web/korean-radish.56a3afe5.webp"
  },
+ "la-galbi": {
+  "original": "assets/illust/ingredients/codex/la-galbi.png",
+  "web": "assets/ingredients/web/la-galbi.f2b13eda.webp"
+ },
+ "oyster-sauce": {
+  "original": "assets/illust/ingredients/codex/oyster-sauce.png",
+  "web": "assets/ingredients/web/oyster-sauce.dfe284da.webp"
+ },
+ "pear-juice": {
+  "original": "assets/illust/ingredients/codex/pear-juice.png",
+  "web": "assets/ingredients/web/pear-juice.fde774d4.webp"
+ },
+ "perilla-leaves": {
+  "original": "assets/illust/ingredients/codex/perilla-leaves.png",
+  "web": "assets/ingredients/web/perilla-leaves.ce155039.webp"
+ },
  "pine-mushroom": {
   "original": "assets/illust/ingredients/codex/pine-mushroom.png",
   "web": "assets/ingredients/web/pine-mushroom.bb42726a.webp"
+ },
+ "pork-belly": {
+  "original": "assets/illust/ingredients/codex/pork-belly.png",
+  "web": "assets/ingredients/web/pork-belly.f6a41fca.webp"
+ },
+ "pork-belly-thin": {
+  "original": "assets/illust/ingredients/codex/pork-belly-thin.png",
+  "web": "assets/ingredients/web/pork-belly-thin.6196157b.webp"
  },
  "red-chili": {
   "original": "assets/illust/ingredients/codex/red-chili.png",
@@ -66,6 +126,10 @@
  "soy-sauce": {
   "original": "assets/illust/ingredients/codex/soy-sauce.png",
   "web": "assets/ingredients/web/soy-sauce.190f6016.webp"
+ },
+ "sugar": {
+  "original": "assets/illust/ingredients/codex/sugar.png",
+  "web": "assets/ingredients/web/sugar.3991554b.webp"
  },
  "water": {
   "original": "assets/illust/ingredients/codex/water.png",

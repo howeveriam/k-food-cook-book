@@ -141,7 +141,7 @@
       "steps": [
         {
           "img": "assets/illust/steps/galbi-step-1.png",
-          "text": "Soak the LA galbi in water for 30 minutes to 1 hour. This draws out the blood and removes impurities like bone dust."
+          "text": "Soak the LA galbi {la-galbi} in water for 30 minutes to 1 hour. This draws out the blood and removes impurities like bone dust."
         },
         {
           "img": "assets/illust/steps/galbi-step-2.png",
@@ -154,7 +154,7 @@
         },
         {
           "img": "assets/illust/steps/galbi-step-4.png",
-          "text": "Make the marinade: combine the green onion, sugar, corn syrup, garlic, cooking wine, ginger, pepper, and sesame oil with the water and pear juice. Stir well until the sugar and syrup are fully dissolved.",
+          "text": "Make the marinade: combine the green onion {green-onion-chopped}, sugar {sugar}, corn syrup {corn-syrup}, garlic {garlic-minced}, cooking wine {cooking-wine}, ginger {ginger-minced}, pepper {black-pepper}, and sesame oil {sesame-oil} with the water {water} and pear juice {pear-juice}. Stir well until the sugar and syrup are fully dissolved.",
           "video": "../assets/video/galbi/galbi-step-4.mp4"
         },
         {

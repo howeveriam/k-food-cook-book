@@ -185,7 +185,7 @@
       "steps": [
         {
           "img": "assets/illust/steps/jjukkumi-step-1-v2.png",
-          "text": "Make the sauce: combine the soy sauce, oyster sauce, chili flakes, corn syrup, gochujang, pepper, and minced garlic in a small bowl. Mix well until smooth.",
+          "text": "Make the sauce: combine the soy sauce {soy-sauce}, oyster sauce {oyster-sauce}, chili flakes {chili-flakes}, corn syrup {corn-syrup}, gochujang {gochujang}, pepper {black-pepper}, and minced garlic {garlic-minced} in a small bowl. Mix well until smooth.",
           "video": "assets/video/jjukkumi_16x9/jjukkumi-step-1.mp4"
         },
         {
@@ -195,27 +195,27 @@
         },
         {
           "img": "assets/illust/steps/jjukkumi-step-3-v3.png",
-          "text": "Slice the onion to a moderate thickness.",
+          "text": "Slice the onion {yellow-onion} to a moderate thickness.",
           "video": "assets/video/jjukkumi_16x9/jjukkumi-step-3.mp4"
         },
         {
           "img": "assets/illust/steps/jjukkumi-step-4-v3.png",
-          "text": "Cut the green onion diagonally (eoseot-sseolgi).",
+          "text": "Cut the green onion {green-onion-chopped} diagonally (eoseot-sseolgi).",
           "video": "assets/video/jjukkumi_16x9/jjukkumi-step-4.mp4"
         },
         {
           "img": "assets/illust/steps/jjukkumi-step-5-v3.png",
-          "text": "Mince the cheongyang chilies finely.",
+          "text": "Mince the cheongyang chilies {cheongyang-chili} finely.",
           "video": "assets/video/jjukkumi_16x9/jjukkumi-step-5.mp4"
         },
         {
           "img": "assets/illust/steps/jjukkumi-step-6-v3.png",
-          "text": "Cut the perilla leaves into bite-size pieces.",
+          "text": "Cut the perilla leaves {perilla-leaves} into bite-size pieces.",
           "video": "assets/video/jjukkumi_16x9/jjukkumi-step-6.mp4"
         },
         {
           "img": "assets/illust/steps/jjukkumi-step-7-v2.png",
-          "text": "Clean the baby octopus: add a tablespoon of flour and massage it in, then rinse under water. (Octopus suckers trap grit, so the flour rub cleans them well.)",
+          "text": "Clean the baby octopus {baby-octopus}: add a tablespoon of flour and massage it in, then rinse under water. (Octopus suckers trap grit, so the flour rub cleans them well.)",
           "video": "assets/video/jjukkumi_16x9/jjukkumi-step-7.mp4"
         },
         {
@@ -236,7 +236,7 @@
         },
         {
           "img": "assets/illust/steps/jjukkumi-step-11-v3.png",
-          "text": "Heat a round wok over high heat and sear the thin-sliced pork belly until golden. (Adding 1 tablespoon of sugar while searing boosts the umami.) Splash in a shot of cheongju or soju to tame any porky smell.",
+          "text": "Heat a round wok over high heat and sear the thin-sliced pork belly {pork-belly-thin} until golden. (Adding 1 tablespoon of sugar while searing boosts the umami.) Splash in a shot of cheongju or soju to tame any porky smell.",
           "video": "assets/video/jjukkumi_16x9/jjukkumi-step-11.mp4"
         },
         {
