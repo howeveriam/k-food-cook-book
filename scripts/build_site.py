@@ -74,6 +74,17 @@ def save_webp(im: Image.Image, out: pathlib.Path, q: int):
 RATIO_WARNINGS = []
 
 
+def hashed(out: pathlib.Path) -> str:
+    """파일 내용이 바뀌면 이름도 바뀌게 한다 (예: step-2-660.1a2b3c4d.webp).
+    같은 이름을 다시 쓰면 브라우저가 예전 그림을 기억해 고친 게 안 보이기 때문."""
+    import hashlib, shutil
+    h = hashlib.sha256(out.read_bytes()).hexdigest()[:8]
+    dst = out.with_name(f"{out.stem}.{h}{out.suffix}")
+    if not dst.exists():
+        shutil.copyfile(out, dst)
+    return dst.name
+
+
 def ratio_off(src: pathlib.Path, tw: int, th: int) -> bool:
     with Image.open(src) as im:
         return abs(im.width / im.height - tw / th) > 0.01
@@ -125,8 +136,9 @@ def build_ingredient(slug: str, site: pathlib.Path, registry: dict):
     if not fresh(out, src):
         im = Image.open(src).convert("RGB").resize((ING_SIZE, ING_SIZE), Image.LANCZOS)
         save_webp(im, out, 78)
-    registry[key] = {"original": str(src.relative_to(ROOT)), "web": f"assets/ingredients/web/{key}.webp"}
-    return f"assets/ingredients/web/{key}.webp"
+    web = f"assets/ingredients/web/{hashed(out)}"
+    registry[key] = {"original": str(src.relative_to(ROOT)), "web": web}
+    return web
 
 
 def copy_shared(site: pathlib.Path):
@@ -155,7 +167,7 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
     for w in HERO_WIDTHS:
         out = rdir / f"hero-{w}.webp"
         cover(hero_src, out, w, w, 82)
-        hero[w] = f"recipes/{rid}/hero-{w}.webp"
+        hero[w] = f"recipes/{rid}/{hashed(out)}"
     steps_img = []
     for i, s in enumerate(T["steps"]):
         urls = {}
@@ -168,7 +180,7 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
                     RATIO_WARNINGS.append(f"{rid}: 스텝 {i + 1} 그림이 3:2가 아니라 흰 여백을 붙였습니다 ({src.name}).")
             else:
                 cover(src, out, w, w * 2 // 3, 80)
-            urls[w] = f"recipes/{rid}/step-{i + 1}-{w}.webp"
+            urls[w] = f"recipes/{rid}/{hashed(out)}"
         steps_img.append(urls)
 
     ing_urls = {}
