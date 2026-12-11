@@ -53,6 +53,62 @@ def fmt_qty(q):
     return f"{whole}{fr}" if fr else str(whole)
 
 
+# 주인님 규칙(2026-12-11): 스텝 글에도 재료 정량을 괄호로 적고, 인분을 바꾸면 같이 바뀐다.
+# 스텝 글에 쓰는 표시: {재료그림이름} = 그 재료의 정량 전부, {재료그림이름:0.5} = 그 재료의 절반,
+# {amt:1:liter} = 재료 목록에 없는 양(인분에 따라 같이 바뀜).
+STEP_TOKEN = re.compile(r"\{([a-z0-9-]+)(?::([0-9.]+))?(?::([^}]+))?\}")
+
+
+def step_parts(text, ingredients, where):
+    by_slug = {}
+    for i, ing in enumerate(ingredients):
+        if ing.get("img"):
+            by_slug.setdefault(ing["img"], []).append(i)
+    parts, pos = [], 0
+    for m in STEP_TOKEN.finditer(text):
+        if m.start() > pos:
+            parts.append(text[pos:m.start()])
+        key, num, unit = m.group(1), m.group(2), m.group(3)
+        if key == "amt":
+            if num is None or unit is None:
+                raise SystemExit(f"{where}: {m.group(0)} 는 {{amt:양:단위}} 모양이어야 합니다")
+            parts.append({"q": float(num), "u": unit})
+        else:
+            idx = by_slug.get(key)
+            if not idx or len(idx) > 1:
+                raise SystemExit(f"{where}: {m.group(0)} 에 맞는 재료가 {'없' if not idx else '여러 개 있'}습니다")
+            ing = ingredients[idx[0]]
+            if ing.get("quantity") is None:
+                raise SystemExit(f"{where}: {key} 는 정량이 없는 재료입니다")
+            f = float(num) if num else 1.0
+            parts.append({"q": ing["quantity"] * f, "u": ing.get("unit") or ""})
+        pos = m.end()
+    if pos < len(text):
+        parts.append(text[pos:])
+    left = re.findall(r"[{}]", "".join(p for p in parts if isinstance(p, str)))
+    if left:
+        raise SystemExit(f"{where}: 짝이 안 맞는 괄호 표시가 남았습니다")
+    return parts
+
+
+def amt_text(q, u):
+    return "(" + fmt_qty(q) + (f" {u}" if u else "") + ")"
+
+
+def step_html_text(parts):
+    out = []
+    for p in parts:
+        if isinstance(p, str):
+            out.append(esc(p))
+        else:
+            out.append(f'<span class="sq" data-q="{p["q"]}" data-u="{attr(p["u"])}">{esc(amt_text(p["q"], p["u"]))}</span>')
+    return "".join(out)
+
+
+def step_plain(parts):
+    return "".join(p if isinstance(p, str) else amt_text(p["q"], p["u"]) for p in parts)
+
+
 def fmt_time(m):
     m = int(m)
     if m >= 60:
@@ -208,7 +264,10 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
 
     # 페이지 안 JSON에는 화면이 쓰는 것만 담는다. 그림은 주소만.
     data = {k: recipe[k] for k in ("id", "base_servings", "ingredients")}
-    data["text"] = {"en": {"steps": [{k: s.get(k) for k in ("text", "timer_minutes", "badge")} for s in T["steps"]]}}
+    parts_all = [step_parts(s["text"], recipe["ingredients"], f"{rid} 스텝 {i + 1}") for i, s in enumerate(T["steps"])]
+    data["text"] = {"en": {"steps": [
+        {"text": step_plain(p), "parts": p, **{k: s.get(k) for k in ("timer_minutes", "badge")}}
+        for s, p in zip(T["steps"], parts_all)]}}
     data["_images"] = {"steps": [u[STEP_WIDTHS[0]] for u in steps_img]}
     data["_videos"] = {}
 
@@ -253,7 +312,7 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
             f'<div class="step-imgwrap"><img src="{u[STEP_WIDTHS[0]]}" srcset="{srcset(u)}" '
             f'sizes="(min-width:600px) 536px, calc(100vw - 48px)" width="660" height="440" '
             f'loading="lazy" decoding="async" alt="Step {i + 1}">{badge}</div>'
-            f"<p>{esc(s['text'])}</p></div>"
+            f"<p>{step_html_text(parts_all[i])}</p></div>"
         )
 
     subs = {}

@@ -236,12 +236,12 @@
       "steps": [
         {
           "img": "assets/illust/steps/sogalbi-jjim-step-1-v2.png",
-          "text": "Rinse the short ribs clean in cold water.",
+          "text": "Rinse the short ribs {beef-short-ribs-braise} clean in cold water.",
           "video": "assets/video/sogalbi_16x9/sogalbi-step-1.mp4"
         },
         {
           "img": "assets/illust/steps/sogalbi-jjim-step-2-v2.png",
-          "text": "Place the rinsed ribs in a large pot, pour in enough water to cover them, and bring to a boil.",
+          "text": "Place the rinsed ribs {beef-short-ribs-braise} in a large pot, pour in enough water to cover them, and bring to a boil.",
           "video": "assets/video/sogalbi_16x9/sogalbi-step-2.mp4"
         },
         {
@@ -256,12 +256,12 @@
         },
         {
           "img": "assets/illust/steps/sogalbi-step-5.png",
-          "text": "Make the braising sauce: combine the chopped green onion, soy sauce, brown sugar, cooking wine, water, garlic, ginger, pepper, and sesame oil in a bowl. Stir until the sugar is fully dissolved.",
+          "text": "Make the braising sauce: combine the chopped green onion {green-onion-chopped}, soy sauce {soy-sauce}, brown sugar {brown-sugar}, cooking wine {cooking-wine}, water {water}, garlic {garlic-minced}, ginger {ginger-minced}, pepper {black-pepper}, and sesame oil {sesame-oil} in a bowl. Stir until the sugar is fully dissolved.",
           "video": "assets/video/sogalbi_16x9/sogalbi-step-5.mp4"
         },
         {
           "img": "assets/illust/steps/sogalbi-step-6.png",
-          "text": "Put the drained ribs and the braising sauce in the large pot, then pour in 1 liter of water.",
+          "text": "Put the drained ribs {beef-short-ribs-braise} and the braising sauce in the large pot, then pour in water {amt:1:liter}.",
           "video": "assets/video/sogalbi_16x9/sogalbi-step-6.mp4"
         },
         {
@@ -272,7 +272,7 @@
         },
         {
           "img": "assets/illust/steps/sogalbi-step-8.png",
-          "text": "While it boils, prep the vegetables: cut the radish into flat squares (nabak), cut the carrot into generous 5 cm chunks, cut the mushrooms into large bite-size pieces, and cut the onion into 3–5 cm chunks.",
+          "text": "While it boils, prep the vegetables: cut the radish {korean-radish} into flat squares (nabak), cut the carrot {carrot} into generous 5 cm chunks, cut the pine mushrooms {pine-mushroom} and shiitake mushrooms {shiitake-v3} into large bite-size pieces, and cut the onion {yellow-onion} into 3–5 cm chunks.",
           "video": "assets/video/sogalbi_16x9/sogalbi-step-8.mp4"
         },
         {
@@ -282,31 +282,31 @@
         },
         {
           "img": "assets/illust/steps/sogalbi-step-10.png",
-          "text": "After 1 hour, add the radish and cook for 15 minutes.",
+          "text": "After 1 hour, add the radish {korean-radish} and cook for 15 minutes.",
           "timer_minutes": 15,
           "video": "assets/video/sogalbi_16x9/sogalbi-step-10.mp4"
         },
         {
           "img": "assets/illust/steps/sogalbi-jjim-step-11-v2.png",
-          "text": "Add the carrot and cook for 10 minutes.",
+          "text": "Add the carrot {carrot} and cook for 10 minutes.",
           "timer_minutes": 10,
           "video": "assets/video/sogalbi_16x9/sogalbi-step-11.mp4"
         },
         {
           "img": "assets/illust/steps/sogalbi-jjim-step-12-v2.png",
-          "text": "Add the mushrooms and cook for 10 minutes.",
+          "text": "Add the pine mushrooms {pine-mushroom} and shiitake mushrooms {shiitake-v3} and cook for 10 minutes.",
           "timer_minutes": 10,
           "video": "assets/video/sogalbi_16x9/sogalbi-step-12.mp4"
         },
         {
           "img": "assets/illust/steps/sogalbi-jjim-step-13-v2.png",
-          "text": "Add the onion and cook for 5 more minutes.",
+          "text": "Add the onion {yellow-onion} and cook for 5 more minutes.",
           "timer_minutes": 5,
           "video": "assets/video/sogalbi_16x9/sogalbi-step-13.mp4"
         },
         {
           "img": "assets/illust/steps/sogalbi-step-14.png",
-          "text": "When the onion turns translucent, add the peppers and green onion, cook for 3 minutes, then turn off the heat.",
+          "text": "When the onion turns translucent, add the Cheongyang chili peppers {cheongyang-chili}, kkwari peppers {kkwari-pepper}, red chili peppers {red-chili} and green onion {green-onion-white}, cook for 3 minutes, then turn off the heat.",
           "timer_minutes": 3,
           "video": "assets/video/sogalbi_16x9/sogalbi-step-14.mp4"
         },
