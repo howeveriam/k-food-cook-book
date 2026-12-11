@@ -130,10 +130,12 @@ def build_ingredient(slug: str, site: pathlib.Path, registry: dict):
             f"재료 '{key}'의 원본이 두 개입니다: {prev['original']} / {src.relative_to(ROOT)}. "
             "어느 판을 쓸지 정해 주세요."
         )
-    if ratio_off(src, 1, 1):
-        RATIO_WARNINGS.append(f"재료 '{key}' 그림이 1:1이 아닙니다 ({src.name}).")
     out = site / "assets" / "ingredients" / "web" / f"{key}.webp"
-    if not fresh(out, src):
+    if ratio_off(src, 1, 1):
+        # 주인님 규칙(2026-12-11): 정사각이 아니면 짧은 쪽에 흰 여백을 더해 정사각으로
+        RATIO_WARNINGS.append(f"재료 '{key}' 그림이 정사각이 아니라 흰 여백을 붙였습니다 ({src.name}).")
+        pad_white(src, out, ING_SIZE, ING_SIZE, 78)
+    elif not fresh(out, src):
         im = Image.open(src).convert("RGB").resize((ING_SIZE, ING_SIZE), Image.LANCZOS)
         save_webp(im, out, 78)
     web = f"assets/ingredients/web/{hashed(out)}"
@@ -161,12 +163,17 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
 
     # 대표 그림과 단계 그림: 이 요리에만 쓰는 그림이라 요리 폴더에 둔다.
     hero_src = ROOT / recipe["illustration"]
-    if ratio_off(hero_src, 1, 1):
-        RATIO_WARNINGS.append(f"{rid}: 대표 그림이 1:1이 아니라 좌우나 위아래가 잘립니다 ({hero_src.name}). 1:1로 다시 그려야 합니다.")
+    hero_square = not ratio_off(hero_src, 1, 1)
+    if not hero_square:
+        # 주인님 규칙(2026-12-11): 자르지 않고 짧은 쪽에 흰 여백을 더해 정사각으로
+        RATIO_WARNINGS.append(f"{rid}: 대표 그림이 정사각이 아니라 흰 여백을 붙였습니다 ({hero_src.name}).")
     hero = {}
     for w in HERO_WIDTHS:
         out = rdir / f"hero-{w}.webp"
-        cover(hero_src, out, w, w, 82)
+        if hero_square:
+            cover(hero_src, out, w, w, 82)
+        else:
+            pad_white(hero_src, out, w, w, 82)
         hero[w] = f"recipes/{rid}/{hashed(out)}"
     steps_img = []
     for i, s in enumerate(T["steps"]):
