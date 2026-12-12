@@ -241,8 +241,9 @@
         },
         {
           "img": "assets/illust/steps/sogalbi-jjim-step-2-v2.png",
-          "text": "Place the rinsed ribs {beef-short-ribs-braise} in a large pot, pour in enough water to cover them, and bring to a boil.",
-          "video": "assets/video/sogalbi_16x9/sogalbi-step-2.mp4"
+          "text": "Place the rinsed ribs {beef-short-ribs-braise} in a large pot, pour in enough water to cover them, and bring to a boil over high heat, about 10 minutes. Once it boils, cook for 5 minutes more so the scum rises out.",
+          "video": "assets/video/sogalbi_16x9/sogalbi-step-2.mp4",
+          "timer_minutes": 5
         },
         {
           "img": "assets/illust/steps/sogalbi-step-3.png",
@@ -313,12 +314,97 @@
         {
           "img": "assets/illust/steps/sogalbi-step-15.png",
           "text": "Cover with the lid and let it rest for 10 minutes before serving.",
-          "video": "assets/video/sogalbi_16x9/sogalbi-step-15.mp4"
+          "video": "assets/video/sogalbi_16x9/sogalbi-step-15.mp4",
+          "timer_minutes": 10
         }
       ],
       "story": "Sogalbi jjim is what my family makes when everyone comes home — the pot alone is the centerpiece. The first time I made it, I skipped the parboil to save time, and the broth turned cloudy with a gamey edge I couldn't fix. Now I never skip it: boil once, rinse clean, and the second simmer rewards you with a clear, glossy sauce and meat that falls off the bone.",
       "title": "Sogalbi Jjim",
       "title_sub": "소갈비찜 · Braised Beef Short Ribs"
+    },
+    "ko": {
+      "title": "소갈비찜",
+      "title_sub": "Sogalbi Jjim",
+      "tags": [
+        "뼈에서 쏙 빠지는 부드러움",
+        "달콤 짭짤한 간장 양념",
+        "명절 대표 요리",
+        "냄비 하나로"
+      ],
+      "about_dish": {
+        "preview": "소갈비찜은 잔칫날 먹는 한국의 대표 찜 요리예요.",
+        "full": "소갈비찜은 잔칫날 먹는 한국의 대표 찜 요리예요. 소갈비를 달콤 짭짤한 간장 양념에 오래 끓여 고기가 뼈에서 쏙 빠질 만큼 부드러워요. 비결은 두 번 끓이기예요. 먼저 한 번 데쳐 잡내를 빼고, 무, 당근, 버섯과 함께 천천히 오래 끓이면 채소에 윤기 나는 양념이 배어요."
+      },
+      "steps": [
+        {
+          "text": "소갈비 {beef-short-ribs-braise}를 찬물에 깨끗이 씻어요.",
+          "img": "assets/illust/steps/sogalbi-jjim-step-1-v2.png"
+        },
+        {
+          "text": "씻은 갈비 {beef-short-ribs-braise}를 큰 냄비에 넣고 잠길 만큼 물을 부어 센불에서 끓여요. 10분쯤 걸려요. 끓어오르면 거품이 다 올라오도록 5분 더 끓여요.",
+          "img": "assets/illust/steps/sogalbi-jjim-step-2-v2.png",
+          "timer_minutes": 5
+        },
+        {
+          "text": "끓어오르면 갈비를 건져 흐르는 물에 다시 깨끗이 씻어요.",
+          "img": "assets/illust/steps/sogalbi-step-3.png"
+        },
+        {
+          "text": "씻은 갈비를 체에 밭쳐 물기를 털어요.",
+          "img": "assets/illust/steps/sogalbi-step-4.png"
+        },
+        {
+          "text": "양념장 만들기: 다진 대파 {green-onion-chopped}, 간장 {soy-sauce}, 황설탕 {brown-sugar}, 맛술 {cooking-wine}, 물 {water}, 다진 마늘 {garlic-minced}, 다진 생강 {ginger-minced}, 후추 {black-pepper}, 참기름 {sesame-oil}을 그릇에 넣고 설탕이 다 녹을 때까지 저어요.",
+          "img": "assets/illust/steps/sogalbi-step-5.png"
+        },
+        {
+          "text": "물기 뺀 갈비 {beef-short-ribs-braise}와 양념장을 큰 냄비에 넣고 물 {amt:1:liter}을 부어요.",
+          "img": "assets/illust/steps/sogalbi-step-6.png"
+        },
+        {
+          "text": "센 불에서 끓기 시작하면 1시간 끓여요.",
+          "img": "assets/illust/steps/sogalbi-step-7.png",
+          "timer_minutes": 60
+        },
+        {
+          "text": "끓이는 동안 채소를 손질해요. 무 {korean-radish}는 납작하게 나박 썰고, 당근 {carrot}은 5cm 정도로 큼직하게, 송이버섯 {pine-mushroom}과 표고버섯 {shiitake-v3}은 큼직한 한입 크기로, 양파 {yellow-onion}는 3~5cm 크기로 썰어요.",
+          "img": "assets/illust/steps/sogalbi-step-8.png"
+        },
+        {
+          "text": "끓는 동안 위로 떠오르는 거품과 불순물을 숟가락으로 걷어 내요.",
+          "img": "assets/illust/steps/sogalbi-step-9.png"
+        },
+        {
+          "text": "1시간이 지나면 무 {korean-radish}를 넣고 15분 끓여요.",
+          "img": "assets/illust/steps/sogalbi-step-10.png",
+          "timer_minutes": 15
+        },
+        {
+          "text": "당근 {carrot}을 넣고 10분 끓여요.",
+          "img": "assets/illust/steps/sogalbi-jjim-step-11-v2.png",
+          "timer_minutes": 10
+        },
+        {
+          "text": "송이버섯 {pine-mushroom}과 표고버섯 {shiitake-v3}을 넣고 10분 끓여요.",
+          "img": "assets/illust/steps/sogalbi-jjim-step-12-v2.png",
+          "timer_minutes": 10
+        },
+        {
+          "text": "양파 {yellow-onion}를 넣고 5분 더 끓여요.",
+          "img": "assets/illust/steps/sogalbi-jjim-step-13-v2.png",
+          "timer_minutes": 5
+        },
+        {
+          "text": "양파가 투명해지면 청양고추 {cheongyang-chili}, 꽈리고추 {kkwari-pepper}, 홍고추 {red-chili}, 대파 {green-onion-white}를 넣고 3분 끓인 뒤 불을 꺼요.",
+          "img": "assets/illust/steps/sogalbi-step-14.png",
+          "timer_minutes": 3
+        },
+        {
+          "text": "뚜껑을 덮고 10분 뜸을 들인 뒤 내요.",
+          "img": "assets/illust/steps/sogalbi-step-15.png",
+          "timer_minutes": 10
+        }
+      ]
     }
   }
 }

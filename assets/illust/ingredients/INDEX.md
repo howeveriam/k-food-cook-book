@@ -60,3 +60,8 @@
 | rice-cake-wheat | Wheat rice cakes (tteokbokki tteok) | 밀떡 | rabokki |
 | fish-cake-sheet | Fish cake sheets | 사각 어묵 | rabokki |
 | green-onion | Green onion | 대파 | rabokki |
+| canned-tuna | Canned tuna | 참치캔 | tuna-sundubu |
+| soft-tofu | Soft tofu (sundubu) | 순두부 | tuna-sundubu |
+| zucchini | Korean zucchini (aehobak) | 애호박 | tuna-sundubu |
+| cooking-oil | Cooking oil | 식용유 | tuna-sundubu |
+| egg | Egg | 달걀 | tuna-sundubu |

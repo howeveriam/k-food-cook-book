@@ -140,16 +140,17 @@
           "img": "assets/illust/steps/rabokki-step-1.png"
         },
         {
-          "text": "Put the green onion {green-onion} and the water {water} in a wide, shallow pan and bring to a boil over medium heat.",
+          "text": "Put the green onion {green-onion} and the water {water} in a wide, shallow pan and bring to a boil over medium heat. It takes about 3 to 4 minutes.",
           "img": "assets/illust/steps/rabokki-step-2.png"
         },
         {
-          "text": "Stir in the ramen seasoning {amt:0.5:packet}, sugar {sugar}, soy sauce {soy-sauce} and gochujang {gochujang}. Taste the broth and add a little more soy sauce or gochujang if it's mild.",
+          "text": "Stir in the ramen seasoning {amt:0.5:packet}, sugar {sugar}, soy sauce {soy-sauce} and gochujang {gochujang}, about 30 seconds until the gochujang fully dissolves. Taste the broth and add a little more soy sauce or gochujang if it's mild.",
           "img": "assets/illust/steps/rabokki-step-3.png"
         },
         {
-          "text": "When the broth is boiling hard, add the fish cake {fish-cake-sheet}.",
-          "img": "assets/illust/steps/rabokki-step-4.png"
+          "text": "When the broth is boiling hard, add the fish cake {fish-cake-sheet} and boil for 1 minute.",
+          "img": "assets/illust/steps/rabokki-step-4.png",
+          "timer_minutes": 1
         },
         {
           "text": "Add the rice cakes {rice-cake-wheat}, plus the chili flakes {chili-flakes} if you like it spicy, and simmer for 3 minutes until the rice cakes soften and puff up.",
@@ -166,6 +167,49 @@
         "Using the whole seasoning packet. The gochujang and soy sauce already bring salt, so a full packet makes it too salty. Half is plenty.",
         "Adding the noodles with the rice cakes. Rice cakes need a head start; the noodles go in last and only need about 3 minutes.",
         "Letting it sit before serving. The noodles keep drinking the sauce, so a few minutes on the stove turns it dry and soft. Eat it straight from the pan."
+      ]
+    },
+    "ko": {
+      "title": "라볶이",
+      "title_sub": "Rabokki",
+      "tags": [
+        "라면 + 떡볶이",
+        "쫄깃쫄깃",
+        "분식집 그 맛",
+        "15분 요리"
+      ],
+      "about_dish": {
+        "preview": "라볶이는 떡볶이에 라면 하나를 넣어 끓이는 분식집 메뉴예요.",
+        "full": "라볶이는 떡볶이에 라면 하나를 넣어 끓이는 분식집 메뉴예요. 쫄깃한 떡과 탱탱한 면이 달콤 매콤한 고추장 양념에 함께 어우러져요. 분식집 맛을 내는 비결은 라면 스프 반 봉지를 국물에 넣는 거예요."
+      },
+      "steps": [
+        {
+          "text": "대파 {green-onion}는 길게 한 번 가른 뒤 4~5cm 길이로 썰어요. 어묵 {fish-cake-sheet}은 한입 크기 세모로 썰어요.",
+          "img": "assets/illust/steps/rabokki-step-1.png"
+        },
+        {
+          "text": "넓고 얕은 팬에 대파 {green-onion}와 물 {water}을 넣고 중불에서 끓여요. 3~4분쯤 걸려요.",
+          "img": "assets/illust/steps/rabokki-step-2.png"
+        },
+        {
+          "text": "라면 스프 {amt:0.5:packet}, 설탕 {sugar}, 간장 {soy-sauce}, 고추장 {gochujang}을 넣고 고추장이 다 풀릴 때까지 30초쯤 저어요. 국물 맛을 보고 싱거우면 간장이나 고추장을 조금 더 넣어요.",
+          "img": "assets/illust/steps/rabokki-step-3.png"
+        },
+        {
+          "text": "국물이 팔팔 끓으면 어묵 {fish-cake-sheet}을 넣고 1분 끓여요.",
+          "img": "assets/illust/steps/rabokki-step-4.png",
+          "timer_minutes": 1
+        },
+        {
+          "text": "떡 {rice-cake-wheat}을 넣고, 맵게 드시려면 고춧가루 {chili-flakes}도 넣어요. 떡이 말랑하게 부풀 때까지 3분 끓여요.",
+          "img": "assets/illust/steps/rabokki-step-5.png",
+          "timer_minutes": 3
+        },
+        {
+          "text": "라면 사리 {instant-ramen}를 넣고 3분쯤 끓여요. 면이 쫄깃하고 국물이 걸쭉하게 졸아들면 바로 드세요.",
+          "img": "assets/illust/steps/rabokki-step-6.png",
+          "timer_minutes": 3
+        }
       ]
     }
   }

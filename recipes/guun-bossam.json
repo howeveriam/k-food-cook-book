@@ -147,7 +147,7 @@
           "img": "assets/illust/steps/step-1.png"
         },
         {
-          "text": "Set the pot over high heat and bring the liquid to a boil.",
+          "text": "Set the pot over high heat and bring the liquid to a boil, about 10 minutes.",
           "img": "assets/illust/steps/step-2.png"
         },
         {
@@ -155,8 +155,9 @@
           "img": "assets/illust/steps/step-3.png"
         },
         {
-          "text": "Heat a heavy pan over medium heat. Lay the pork in, fatty side down first. The fat will slowly render out into lard; once it does, turn the chunks and brown every side evenly, nice and golden.",
-          "img": "assets/illust/steps/step-4.png"
+          "text": "Heat a heavy pan over medium heat for 1 minute. Lay the pork in, fatty side down first, and cook for about 5 minutes until the fat renders out. Then turn the chunks and brown every other side for 2 to 3 minutes each, until nice and golden.",
+          "img": "assets/illust/steps/step-4.png",
+          "timer_minutes": 5
         },
         {
           "text": "When the braising liquid is boiling, lower the seared pork in so it's fully submerged.",
@@ -176,6 +177,53 @@
       "story": "Bossam was restaurant food in my head — something you order, never make. Then I found a video that seared the pork before braising it, and everything clicked. The broth is sweet, salty, and a little funky from the doenjang, and the sear gives the meat a roasted depth that plain boiled bossam never has. My first try, the kitchen smelled like a Korean restaurant for two days. Worth it.",
       "title": "Grilled Bossam",
       "title_sub": "구운 보쌈 · Seared & Braised Pork"
+    },
+    "ko": {
+      "title": "구운 보쌈",
+      "title_sub": "Grilled Bossam",
+      "tags": [
+        "노릇하게 구운 겉면",
+        "달콤함",
+        "입에서 살살 녹는 부드러움",
+        "다 같이 먹는 요리"
+      ],
+      "about_dish": {
+        "preview": "보쌈은 여럿이 모여 먹는 한국 음식이에요.",
+        "full": "보쌈은 여럿이 모여 먹는 한국 음식이에요. 부드럽게 삶은 돼지고기를 도톰하게 썰어 김치와 쌈장을 곁들여 아삭한 상추에 싸 먹어요. 예전에는 동네 사람들이 모여 김장하는 날 함께 먹던 음식이에요.\n\n이 레시피는 삶기 전에 고기를 노릇하게 굽는 게 핵심이에요. 그냥 삶은 보쌈에는 없는 고소한 맛과 바삭한 가장자리가 생기고, 오래 삶아서 속은 아주 부드러워요.\n\n고기 한 점, 김치 조금, 쌈장 살짝 올려 상추에 싸서 한입에 드세요."
+      },
+      "steps": [
+        {
+          "text": "삶을 물 만들기: 큰 냄비에 물 {water}을 붓고 양파 {yellow-onion}, 대파뿌리 {green-onion-roots}, 마늘 {garlic}, 생강 {ginger}, 월계수잎 {bay-leaves}, 설탕 {sugar}, 된장 {doenjang}, 간장 {soy-sauce}, 물엿 {corn-syrup}을 모두 넣어요. 된장, 설탕, 물엿이 다 풀릴 때까지 잘 저어요.",
+          "img": "assets/illust/steps/step-1.png"
+        },
+        {
+          "text": "냄비를 센불에 올려 끓여요. 10분쯤 걸려요.",
+          "img": "assets/illust/steps/step-2.png"
+        },
+        {
+          "text": "끓이는 동안 돼지고기 {pork-belly}를 씻어 키친타월로 물기를 완전히 닦아요. 물기가 없어야 겉이 잘 구워져요.",
+          "img": "assets/illust/steps/step-3.png"
+        },
+        {
+          "text": "두꺼운 팬을 중불에 1분 달궈요. 고기를 비계 쪽부터 올려 5분쯤 구워 기름을 빼요. 그다음 고기를 돌려 가며 나머지 면을 2~3분씩 노릇하게 구워요.",
+          "img": "assets/illust/steps/step-4.png",
+          "timer_minutes": 5
+        },
+        {
+          "text": "삶을 물이 끓으면 구운 고기를 완전히 잠기게 넣어요.",
+          "img": "assets/illust/steps/step-5.png"
+        },
+        {
+          "text": "센 불에서 40분 삶아 고기를 속까지 부드럽게 익혀요.",
+          "img": "assets/illust/steps/step-6.png",
+          "timer_minutes": 40
+        },
+        {
+          "text": "불을 끄고 고기를 국물에 담근 채 10분 두어요. 그다음 건져서 도톰하게 썰어 내요.",
+          "img": "assets/illust/steps/step-7.png",
+          "timer_minutes": 10
+        }
+      ]
     }
   },
   "nutrition": {

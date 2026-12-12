@@ -3,6 +3,11 @@
 
 사용법: python3 scripts/build_site.py recipes/<id>.json [recipes/<id2>.json ...] --out site
 
+한국어판: 영어 페이지를 만들 때 늘 한국어 페이지도 같이 만든다 (주인님 규칙 2026-12-11).
+  python3 scripts/build_site.py recipes/<id>.json --out <폴더> --lang ko  ->  <id>.ko.html
+  레시피 JSON의 text.ko에 제목·칩·About·스텝 글을 넣는다. 한국어판은 주인님이 정하실
+  때까지 비공개 미리보기로만 둔다.
+
 예전 build_page.py와 다른 점
 - 그림·폰트를 페이지에 base64로 넣지 않는다. 파일로 한 번만 만들고 주소로 부른다.
 - 재료 그림은 재료마다 원본 하나만 두고, 웹용 webp도 재료마다 하나만 만든다.
@@ -31,6 +36,47 @@ STEP_WIDTHS = (660, 1080)      # 틀 3:2, 그림은 비율 그대로
 ING_SIZE = 160                 # 48px 원을 3배 화면까지 선명하게
 VERSION_RE = re.compile(r"-v\d+$")
 
+# 주인님 규칙(2026-12-11): 영어 페이지를 만들 때 한국어 페이지도 같이 만든다 (--lang ko, <id>.ko.html).
+LANG = "en"
+UNIT_KO = {"cup": "컵", "cups": "컵", "tbsp": "큰술", "tsp": "작은술", "g": "g", "kg": "kg",
+           "lb": "파운드", "oz": "온스", "piece": "개", "pieces": "개", "": "개", "stalk": "대",
+           "stalks": "대", "pack": "봉지", "packet": "봉지", "sheets": "장", "sheet": "장",
+           "cloves": "쪽", "clove": "쪽", "leaves": "장", "pinch": "꼬집", "can": "캔",
+           "liter": "L", "liters": "L", "ml": "ml"}
+UI_KO = {"a pinch": "조금", "Show less": "접기", "Show all ingredients": "재료 전부 보기",
+         "Close": "닫기", "More": "더 보기", "Remove from favorites": "저장 취소",
+         "Save recipe": "레시피 저장", "Pause": "일시정지", "Resume": "계속",
+         "Start timer": "타이머 시작", "Timer finished": "타이머 끝", "Done": "완료",
+         "Next": "다음", "_sep": "", "_stepOf": "스텝 {n} / {t}"}
+PAGE_KO = [('<html lang="en">', '<html lang="ko">'), ('aria-label="Go back"', 'aria-label="뒤로 가기"'),
+           ('>Recipe Details<', '>레시피<'), ('aria-label="Recipe options"', 'aria-label="레시피 메뉴"'),
+           ('>Print recipe<', '>레시피 인쇄<'), ('aria-label="Save recipe"', 'aria-label="레시피 저장"'),
+           ('>About this dish<', '>이 요리는요<'), ('>More</button>', '>더 보기</button>'),
+           ('>Difficulty<', '>난이도<'), ('Prep Time<strong>', '준비 시간<strong>'),
+           ('Cook Time<strong>', '조리 시간<strong>'), ('Rest Time<strong>', '쉬는 시간<strong>'),
+           ('>Ingredients<', '>재료<'), ('Servings<div', '인분<div'),
+           ('aria-label="Decrease servings"', 'aria-label="인분 줄이기"'),
+           ('aria-label="Increase servings"', 'aria-label="인분 늘리기"'),
+           ('>Show all ingredients<', '>재료 전부 보기<'), ('>Nutrition Facts<', '>영양 정보<'),
+           ('>Directions<', '>만드는 법<'), ('>Start cooking<', '>요리 시작<'),
+           ('>Cooking mode<', '>요리 모드<'), ('>Close</button>', '>닫기</button>'),
+           ('alt="Step illustration"', 'alt="스텝 그림"'), ('aria-label="Reset"', 'aria-label="처음으로"'),
+           ('>Reset<', '>처음으로<'), ('aria-label="Start timer"', 'aria-label="타이머 시작"'),
+           ('>Start timer<', '>타이머 시작<'), ('>Previous<', '>이전<'), ('>Next<', '>다음<')]
+
+
+def ko():
+    return LANG == "ko"
+
+
+def unit_l(u):
+    if not ko():
+        return u or ""
+    u = u or ""
+    if u not in UNIT_KO:
+        raise SystemExit(f"한국어 단위가 없습니다: '{u}' (UNIT_KO에 더해 주세요)")
+    return UNIT_KO[u]
+
 
 def esc(s):
     return htmlmod.escape(s, quote=False)
@@ -45,7 +91,7 @@ def fmt_qty(q):
         return ""
     quarters = round(q * 4)
     if quarters == 0:
-        return "a pinch"
+        return "조금" if ko() else "a pinch"
     whole, rem = divmod(quarters, 4)
     fr = ["", "¼", "½", "¾"][rem]
     if whole == 0:
@@ -72,7 +118,7 @@ def step_parts(text, ingredients, where):
         if key == "amt":
             if num is None or unit is None:
                 raise SystemExit(f"{where}: {m.group(0)} 는 {{amt:양:단위}} 모양이어야 합니다")
-            parts.append({"q": float(num), "u": unit})
+            parts.append({"q": float(num), "u": unit_l(unit)})
         else:
             idx = by_slug.get(key)
             if not idx or len(idx) > 1:
@@ -81,7 +127,7 @@ def step_parts(text, ingredients, where):
             if ing.get("quantity") is None:
                 raise SystemExit(f"{where}: {key} 는 정량이 없는 재료입니다")
             f = float(num) if num else 1.0
-            parts.append({"q": ing["quantity"] * f, "u": ing.get("unit") or ""})
+            parts.append({"q": ing["quantity"] * f, "u": unit_l(ing.get("unit"))})
         pos = m.end()
     if pos < len(text):
         parts.append(text[pos:])
@@ -92,7 +138,7 @@ def step_parts(text, ingredients, where):
 
 
 def amt_text(q, u):
-    return "(" + fmt_qty(q) + (f" {u}" if u else "") + ")"
+    return "(" + fmt_qty(q) + ((u if ko() else f" {u}") if u else "") + ")"
 
 
 def step_html_text(parts):
@@ -113,8 +159,10 @@ def fmt_time(m):
     m = int(m)
     if m >= 60:
         h, r = divmod(m, 60)
+        if ko():
+            return f"{h}시간" + (f" {r}분" if r else "")
         return f"{h}h" + (f"{r}m" if r else "")
-    return f"{m}m"
+    return f"{m}분" if ko() else f"{m}m"
 
 
 def fresh(out: pathlib.Path, src: pathlib.Path) -> bool:
@@ -229,7 +277,9 @@ def copy_shared(site: pathlib.Path):
 def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) -> pathlib.Path:
     recipe = json.loads(recipe_path.read_text(encoding="utf-8"))
     rid = recipe["id"]
-    T = recipe["text"]["en"]
+    T = recipe["text"][LANG]
+    about = T.get("about_dish") or recipe["about_dish"]
+    tags = T.get("tags") or recipe.get("tags", [])
     rdir = site / "recipes" / rid
 
     # 대표 그림과 단계 그림: 이 요리에만 쓰는 그림이라 요리 폴더에 둔다.
@@ -264,6 +314,9 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
 
     # 페이지 안 JSON에는 화면이 쓰는 것만 담는다. 그림은 주소만.
     data = {k: recipe[k] for k in ("id", "base_servings", "ingredients")}
+    if ko():
+        data["ingredients"] = [dict(i, unit=unit_l(i.get("unit"))) for i in recipe["ingredients"]]
+        data["ui"] = UI_KO
     parts_all = [step_parts(s["text"], recipe["ingredients"], f"{rid} 스텝 {i + 1}") for i, s in enumerate(T["steps"])]
     data["text"] = {"en": {"steps": [
         {"text": step_plain(p), "parts": p, **{k: s.get(k) for k in ("timer_minutes", "badge")}}
@@ -274,12 +327,12 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
     def srcset(urls):
         return ", ".join(f"{u} {w}w" for w, u in urls.items())
 
-    chips = "".join(f'<span class="chip">{esc(t)}</span>' for t in recipe.get("tags", []))
-    about_full = "".join(f"<p>{esc(p)}</p>" for p in recipe["about_dish"]["full"].split("\n\n"))
+    chips = "".join(f'<span class="chip">{esc(t)}</span>' for t in tags)
+    about_full = "".join(f"<p>{esc(p)}</p>" for p in about["full"].split("\n\n"))
 
     rows = []
     for i, ing in enumerate(recipe["ingredients"]):
-        unit = f' {ing["unit"]}' if ing["unit"] else ""
+        unit = (unit_l(ing["unit"]) if ko() else (f' {ing["unit"]}' if ing["unit"] else ""))
         url = ing_urls.get(ing.get("img"))
         img = (f'<img src="{url}" alt="" width="48" height="48" loading="lazy" decoding="async">'
                if url else "")
@@ -288,18 +341,20 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
             + (" hidden" if i >= 5 else "") + ">"
             + img
             + f'<span class="qty">{fmt_qty(ing["quantity"])}{unit}</span>'
-            + f'<span class="nm">{esc(ing["name"]["en"])}</span>'
+            + f'<span class="nm">{esc(ing["name"]["kr" if ko() else "en"])}</span>'
             + '<span class="tick">✓</span></li>'
         )
 
     N = recipe["nutrition"]
     divider = (ICONS / "divider-v.svg").read_text()
+    NK = ("칼로리", "지방", "탄수화물", "단백질") if ko() else ("CALORIES", "FAT", "CARBS", "PROTEIN")
     nutri = divider.join([
-        f'<div class="cell"><div class="k">CALORIES</div><div class="v">{N["kcal"]}</div></div>',
-        f'<div class="cell"><div class="k">FAT</div><div class="v">{N["fat_g"]}g</div></div>',
-        f'<div class="cell"><div class="k">CARBS</div><div class="v">{N["carbs_g"]}g</div></div>',
-        f'<div class="cell"><div class="k">PROTEIN</div><div class="v">{N["protein_g"]}g</div></div>',
+        f'<div class="cell"><div class="k">{NK[0]}</div><div class="v">{N["kcal"]}</div></div>',
+        f'<div class="cell"><div class="k">{NK[1]}</div><div class="v">{N["fat_g"]}g</div></div>',
+        f'<div class="cell"><div class="k">{NK[2]}</div><div class="v">{N["carbs_g"]}g</div></div>',
+        f'<div class="cell"><div class="k">{NK[3]}</div><div class="v">{N["protein_g"]}g</div></div>',
     ])
+    step_word = "스텝" if ko() else "Step"
 
     clock = (ICONS / "clock.svg").read_text()
     step_html = []
@@ -308,10 +363,10 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
                  if s.get("badge") else "")
         u = steps_img[i]
         step_html.append(
-            f'<div class="step"><div class="s-label">Step {i + 1}</div>'
+            f'<div class="step"><div class="s-label">{step_word} {i + 1}</div>'
             f'<div class="step-imgwrap"><img src="{u[STEP_WIDTHS[0]]}" srcset="{srcset(u)}" '
             f'sizes="(min-width:600px) 536px, calc(100vw - 48px)" width="660" height="440" '
-            f'loading="lazy" decoding="async" alt="Step {i + 1}">{badge}</div>'
+            f'loading="lazy" decoding="async" alt="{step_word} {i + 1}">{badge}</div>'
             f"<p>{step_html_text(parts_all[i])}</p></div>"
         )
 
@@ -340,7 +395,7 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
         "__HERO_ALT__": attr(T["title"]),
         "__TITLE__": esc(T["title"]),
         "__CHIPS__": chips,
-        "__ABOUT_PREVIEW__": esc(recipe["about_dish"]["preview"]),
+        "__ABOUT_PREVIEW__": esc(about["preview"]),
         "__ABOUT_FULL__": about_full,
         "__PREP__": fmt_time(recipe["prep_minutes"]),
         "__COOK__": fmt_time(recipe["cook_minutes"]),
@@ -353,20 +408,26 @@ def build_recipe(recipe_path: pathlib.Path, site: pathlib.Path, registry: dict) 
         "__RECIPE_JSON__": json.dumps(data, ensure_ascii=False).replace("<", "\\u003c"),
     })
     page = (SRC / "page.html").read_text(encoding="utf-8")
+    if ko():
+        for a, b in PAGE_KO:
+            if a not in page:
+                raise SystemExit(f"페이지 틀에서 '{a}'를 못 찾았습니다 (한국어 바꾸기)")
+            page = page.replace(a, b)
     for k, v in subs.items():
         page = page.replace(k, v)
     left = sorted(set(re.findall(r"__[A-Z_]+__", page)))
     if left:
         raise SystemExit(f"채우지 못한 자리: {left}")
     page = page.replace("<title>K-Food Kitchen</title>", f"<title>{esc(T['title'])} · K-Food Kitchen</title>")
-    out = site / f"{rid}.html"
+    out = site / (f"{rid}.ko.html" if ko() else f"{rid}.html")
     out.write_text(page, encoding="utf-8")
     return out
 
 
 def check_about_preview(recipe_path: pathlib.Path):
     r = json.loads(recipe_path.read_text(encoding="utf-8"))
-    p, full = r["about_dish"]["preview"], r["about_dish"]["full"]
+    about = r["text"].get(LANG, {}).get("about_dish") or r["about_dish"]
+    p, full = about["preview"], about["full"]
     problems = []
     if len(p) > 100:
         problems.append(f"미리보기가 {len(p)}자 (100자 넘음)")
@@ -379,7 +440,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("recipes", nargs="+")
     ap.add_argument("--out", default="site")
+    ap.add_argument("--lang", default="en", choices=("en", "ko"))
     a = ap.parse_args()
+    global LANG
+    LANG = a.lang
     site = (ROOT / a.out).resolve()
     site.mkdir(parents=True, exist_ok=True)
     reg_path = site / "assets" / "ingredients" / "index.json"

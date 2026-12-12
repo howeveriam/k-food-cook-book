@@ -19,6 +19,10 @@
   "original": "assets/illust/ingredients/codex/brown-sugar.png",
   "web": "assets/ingredients/web/brown-sugar.70246d48.webp"
  },
+ "canned-tuna": {
+  "original": "assets/illust/ingredients/codex/canned-tuna.png",
+  "web": "assets/ingredients/web/canned-tuna.e2a357e1.webp"
+ },
  "carrot": {
   "original": "assets/illust/ingredients/codex/carrot.png",
   "web": "assets/ingredients/web/carrot.46c53397.webp"
@@ -31,6 +35,10 @@
   "original": "assets/illust/ingredients/codex/chili-flakes.png",
   "web": "assets/ingredients/web/chili-flakes.0700c756.webp"
  },
+ "cooking-oil": {
+  "original": "assets/illust/ingredients/codex/cooking-oil.png",
+  "web": "assets/ingredients/web/cooking-oil.cc3fec74.webp"
+ },
  "cooking-wine": {
   "original": "assets/illust/ingredients/codex/cooking-wine.png",
   "web": "assets/ingredients/web/cooking-wine.fa762624.webp"
@@ -42,6 +50,10 @@
  "doenjang": {
   "original": "assets/illust/ingredients/codex/doenjang.png",
   "web": "assets/ingredients/web/doenjang.e3c6f8ee.webp"
+ },
+ "egg": {
+  "original": "assets/illust/ingredients/codex/egg.png",
+  "web": "assets/ingredients/web/egg.d7c59113.webp"
  },
  "fish-cake-sheet": {
   "original": "assets/illust/ingredients/codex/fish-cake-sheet.png",
@@ -139,6 +151,10 @@
   "original": "assets/illust/ingredients/codex/shiitake-v3.png",
   "web": "assets/ingredients/web/shiitake.6008b975.webp"
  },
+ "soft-tofu": {
+  "original": "assets/illust/ingredients/codex/soft-tofu.png",
+  "web": "assets/ingredients/web/soft-tofu.18e1370d.webp"
+ },
  "soy-sauce": {
   "original": "assets/illust/ingredients/codex/soy-sauce.png",
   "web": "assets/ingredients/web/soy-sauce.190f6016.webp"
@@ -154,5 +170,9 @@
  "yellow-onion": {
   "original": "assets/illust/ingredients/codex/yellow-onion.png",
   "web": "assets/ingredients/web/yellow-onion.bf524ead.webp"
+ },
+ "zucchini": {
+  "original": "assets/illust/ingredients/codex/zucchini.png",
+  "web": "assets/ingredients/web/zucchini.2289fbaf.webp"
  }
 }

@@ -191,7 +191,8 @@
         {
           "img": "assets/illust/steps/jjukkumi-step-2-v4.png",
           "text": "Rest the mixed sauce in the refrigerator for about 1 hour to let the flavors meld.",
-          "video": "assets/video/jjukkumi_16x9/jjukkumi-step-2.mp4"
+          "video": "assets/video/jjukkumi_16x9/jjukkumi-step-2.mp4",
+          "timer_minutes": 60
         },
         {
           "img": "assets/illust/steps/jjukkumi-step-3-v3.png",
@@ -236,13 +237,15 @@
         },
         {
           "img": "assets/illust/steps/jjukkumi-step-11-v3.png",
-          "text": "Heat a round wok over high heat and sear the thin-sliced pork belly {pork-belly-thin} until golden. (Adding 1 tablespoon of sugar while searing boosts the umami.) Splash in a shot of cheongju or soju to tame any porky smell.",
-          "video": "assets/video/jjukkumi_16x9/jjukkumi-step-11.mp4"
+          "text": "Heat a round wok over high heat for 1 minute, then sear the thin-sliced pork belly {pork-belly-thin} for 3 to 4 minutes until golden. (Adding 1 tablespoon of sugar while searing boosts the umami.) Splash in a shot of cheongju or soju to tame any porky smell.",
+          "video": "assets/video/jjukkumi_16x9/jjukkumi-step-11.mp4",
+          "timer_minutes": 3
         },
         {
           "img": "assets/illust/steps/jjukkumi-step-12-v3.png",
-          "text": "Once the pork is cooked, reduce to medium-low heat. Add the seasoned octopus plus 1 more tablespoon of sauce, and toss together.",
-          "video": "assets/video/jjukkumi_16x9/jjukkumi-step-12.mp4"
+          "text": "Once the pork is cooked, reduce to medium-low heat. Add the seasoned octopus plus 1 more tablespoon of sauce, and toss together for about 1 minute, until the octopus is coated.",
+          "video": "assets/video/jjukkumi_16x9/jjukkumi-step-12.mp4",
+          "timer_minutes": 1
         },
         {
           "img": "assets/illust/steps/jjukkumi-step-13-v4.png",
@@ -253,6 +256,78 @@
       "story": "Jjukkumi was my gateway to loving octopus. I'd only had rubbery nakji before, but a friend's mom made this stir-fry and the tiny octopuses were sweet and bouncy, not chewy at all. Her secret was the one-minute blanch — no more — and the sauce resting for a full hour before it ever touched the pan. The perilla leaves at the end are non-negotiable; they wilt into the spicy sauce and add this herbal freshness that cuts through the richness of the pork belly. I make this whenever friends come over with beer.",
       "title": "Jjukkumi Samgyeopsal Stir-fry",
       "title_sub": "쭈꾸미삼겹살볶음 · Spicy Baby Octopus & Pork Belly Stir-fry"
+    },
+    "ko": {
+      "title": "쭈꾸미 삼겹살 볶음",
+      "title_sub": "Jjukkumi Samgyeopsal Stir-fry",
+      "tags": [
+        "매콤",
+        "한국 술집 안주",
+        "볶음 요리",
+        "맥주 안주"
+      ],
+      "about_dish": {
+        "preview": "쭈꾸미는 처음엔 낯설어도 한 번 먹어 보면 반하는 재료예요.",
+        "full": "쭈꾸미는 처음엔 낯설어도 한 번 먹어 보면 반하는 재료예요. 비결은 데치기예요. 소주를 조금 넣은 끓는 물에 1분만 데치면 비린내가 사라지고 달콤하고 탱탱해요. 1시간 숙성한 고추장 양념에 대패삼겹살과 함께 센 불에 볶고, 마지막에 깻잎을 넣어 숨만 죽여요. 맵고 짭짤해서 시원한 맥주와 정말 잘 어울려요."
+      },
+      "steps": [
+        {
+          "text": "양념장 만들기: 간장 {soy-sauce}, 굴소스 {oyster-sauce}, 고춧가루 {chili-flakes}, 물엿 {corn-syrup}, 고추장 {gochujang}, 후추 {black-pepper}, 다진 마늘 {garlic-minced}을 작은 그릇에 넣고 매끈하게 섞어요.",
+          "img": "assets/illust/steps/jjukkumi-step-1-v2.png"
+        },
+        {
+          "text": "섞은 양념장은 냉장고에 1시간쯤 두어 맛이 어우러지게 해요.",
+          "img": "assets/illust/steps/jjukkumi-step-2-v4.png",
+          "timer_minutes": 60
+        },
+        {
+          "text": "양파 {yellow-onion}는 적당한 두께로 채 썰어요.",
+          "img": "assets/illust/steps/jjukkumi-step-3-v3.png"
+        },
+        {
+          "text": "대파 {green-onion-chopped}는 어슷 썰어요.",
+          "img": "assets/illust/steps/jjukkumi-step-4-v3.png"
+        },
+        {
+          "text": "청양고추 {cheongyang-chili}는 잘게 다져요.",
+          "img": "assets/illust/steps/jjukkumi-step-5-v3.png"
+        },
+        {
+          "text": "깻잎 {perilla-leaves}은 한입 크기로 썰어요.",
+          "img": "assets/illust/steps/jjukkumi-step-6-v3.png"
+        },
+        {
+          "text": "쭈꾸미 {baby-octopus} 손질: 밀가루 1큰술을 넣고 바락바락 주무른 뒤 물에 헹궈요. (빨판에 낀 이물질이 밀가루로 잘 빠져요.)",
+          "img": "assets/illust/steps/jjukkumi-step-7-v2.png"
+        },
+        {
+          "text": "끓는 물에 청주나 소주를 한 잔 넣고 쭈꾸미를 1분 데쳐요. (술이 비린내를 없애 줘요.)",
+          "img": "assets/illust/steps/jjukkumi-step-8-v2.png",
+          "badge": "1분"
+        },
+        {
+          "text": "데친 쭈꾸미는 물기를 빼고 한입 크기로 잘라요. 머리는 반으로, 다리는 2~3토막으로 잘라요.",
+          "img": "assets/illust/steps/jjukkumi-step-9-v3.png"
+        },
+        {
+          "text": "자른 쭈꾸미를 그릇에 담고 숙성한 양념장 3큰술을 넣어 버무려요. (요리용 장갑을 끼고 손으로 버무리면 편해요.)",
+          "img": "assets/illust/steps/jjukkumi-step-10-v2.png"
+        },
+        {
+          "text": "둥근 웍을 센불에 1분 달구고 대패삼겹살 {pork-belly-thin}을 3~4분 노릇하게 구워요. (구울 때 설탕 1큰술을 넣으면 감칠맛이 살아요.) 청주나 소주를 한 잔 둘러 돼지 냄새를 잡아요.",
+          "img": "assets/illust/steps/jjukkumi-step-11-v3.png",
+          "timer_minutes": 3
+        },
+        {
+          "text": "고기가 익으면 중약불로 줄이고, 양념한 쭈꾸미와 양념장 1큰술을 더 넣어 1분쯤 볶아요. 쭈꾸미에 양념이 고루 묻으면 돼요.",
+          "img": "assets/illust/steps/jjukkumi-step-12-v3.png",
+          "timer_minutes": 1
+        },
+        {
+          "text": "손질한 채소를 모두 넣고 센 불에서 1분쯤 볶아 바로 내요.",
+          "img": "assets/illust/steps/jjukkumi-step-13-v4.png"
+        }
+      ]
     }
   }
 }

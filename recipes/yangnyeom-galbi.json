@@ -141,7 +141,8 @@
       "steps": [
         {
           "img": "assets/illust/steps/galbi-step-1.png",
-          "text": "Soak the LA galbi {la-galbi} in water for 30 minutes to 1 hour. This draws out the blood and removes impurities like bone dust."
+          "text": "Soak the LA galbi {la-galbi} in water for 30 minutes to 1 hour. This draws out the blood and removes impurities like bone dust.",
+          "timer_minutes": 30
         },
         {
           "img": "assets/illust/steps/galbi-step-2.png",
@@ -174,13 +175,15 @@
         },
         {
           "img": "assets/illust/steps/galbi-step-8.png",
-          "text": "Cover with a lid and cook over medium heat, flipping the ribs every 3 to 5 minutes. The trapped steam cooks the meat through while protecting the surface from burning.",
-          "video": "../assets/video/galbi/galbi-step-8.mp4"
+          "text": "Cover with a lid and cook over medium heat for about 10 to 12 minutes, flipping the ribs every 3 to 5 minutes. The trapped steam cooks the meat through while protecting the surface from burning.",
+          "video": "../assets/video/galbi/galbi-step-8.mp4",
+          "timer_minutes": 10
         },
         {
           "img": "assets/illust/steps/galbi-step-9.png",
-          "text": "Once the meat is mostly cooked, uncover and sear over high heat, letting the marinade reduce and glaze the ribs.",
-          "video": "../assets/video/galbi/galbi-step-9.mp4"
+          "text": "When the meat is no longer pink inside, uncover, turn the heat to high and sear for 2 to 3 minutes, letting the marinade reduce and glaze the ribs.",
+          "video": "../assets/video/galbi/galbi-step-9.mp4",
+          "timer_minutes": 2
         },
         {
           "img": "assets/illust/steps/galbi-step-10.png",
@@ -195,6 +198,66 @@
         "Skipping the soak. The ribs need 30 minutes to an hour in water to draw out the blood and bone dust — skip it and the marinade tastes muddy.",
         "Searing over high heat from the start. The sweet marinade burns before the meat cooks through. Lid on, medium heat first to steam, then high heat to glaze.",
         "Not reserving marinade for the pan. Spooning a little extra over the ribs in the pan keeps the sauce from scorching and gives you that glossy finish."
+      ]
+    },
+    "ko": {
+      "title": "양념갈비",
+      "title_sub": "Yangnyeom Galbi",
+      "tags": [
+        "달콤 짭짤",
+        "캐러멜처럼 구운 가장자리",
+        "한국식 BBQ 대표 메뉴",
+        "미리 재워 두는 양념"
+      ],
+      "about_dish": {
+        "preview": "갈비는 한국에서 특별한 날 먹는 음식이에요.",
+        "full": "갈비는 한국에서 특별한 날 먹는 음식이에요. 얇게 자른 소갈비를 배, 마늘, 간장으로 만든 달콤 짭짤한 양념에 재운 뒤 팬에 구우면 설탕이 졸아 윤기 나게 그을려요. 비결은 두 번 굽기예요. 먼저 뚜껑을 덮어 김으로 속까지 익히고, 마지막에 센 불로 양념을 졸여 끈적하게 입혀요."
+      },
+      "steps": [
+        {
+          "text": "LA 갈비 {la-galbi}를 물에 30분~1시간 담가요. 핏물과 뼛가루 같은 불순물이 빠져요.",
+          "img": "assets/illust/steps/galbi-step-1.png",
+          "timer_minutes": 30
+        },
+        {
+          "text": "갈비를 건져 흐르는 물에 깨끗이 씻어요. 뼈 주변은 특히 꼼꼼히 문질러요.",
+          "img": "assets/illust/steps/galbi-step-2.png"
+        },
+        {
+          "text": "씻은 갈비를 체에 밭쳐 물기를 털어요.",
+          "img": "assets/illust/steps/galbi-step-3.png"
+        },
+        {
+          "text": "양념 만들기: 다진 대파 {green-onion-chopped}, 설탕 {sugar}, 물엿 {corn-syrup}, 다진 마늘 {garlic-minced}, 맛술 {cooking-wine}, 다진 생강 {ginger-minced}, 후추 {black-pepper}, 참기름 {sesame-oil}에 물 {water}과 배주스 {pear-juice}를 넣고 설탕과 물엿이 다 녹을 때까지 잘 저어요.",
+          "img": "assets/illust/steps/galbi-step-4.png"
+        },
+        {
+          "text": "넉넉한 통에 갈비를 한 층씩 깔고, 층마다 양념을 부어 고루 잠기게 해요.",
+          "img": "assets/illust/steps/galbi-step-5-v4.png"
+        },
+        {
+          "text": "갈비를 양념에 꾹꾹 눌러 담고 뚜껑을 덮어 냉장고에서 하루쯤 재워요.",
+          "img": "assets/illust/steps/galbi-step-6.png",
+          "badge": "24시간"
+        },
+        {
+          "text": "재운 갈비를 넓은 팬에 펼치고, 갈비 한 줄마다 남겨 둔 양념을 1큰술씩 끼얹어요 (4줄이면 4큰술). 양념이 더 있어야 고기가 익기 전에 단 양념이 타지 않아요.",
+          "img": "assets/illust/steps/galbi-step-7.png"
+        },
+        {
+          "text": "뚜껑을 덮고 중불에서 10~12분쯤 익혀요. 3~5분마다 뒤집어요. 갇힌 김이 고기를 속까지 익히고 겉은 타지 않게 해 줘요.",
+          "img": "assets/illust/steps/galbi-step-8.png",
+          "timer_minutes": 10
+        },
+        {
+          "text": "고기 속이 더 이상 빨갛지 않으면 뚜껑을 열고 센불로 올려 2~3분 구워요. 양념이 졸아들며 갈비에 윤기 나게 입혀져요.",
+          "img": "assets/illust/steps/galbi-step-9.png",
+          "timer_minutes": 2
+        },
+        {
+          "text": "노릇하게 구운 갈비를 한입 크기로 잘라 내요.",
+          "img": "assets/illust/steps/galbi-step-10.png"
+        }
       ]
     }
   }
