@@ -42,7 +42,7 @@ UNIT_KO = {"cup": "컵", "cups": "컵", "tbsp": "큰술", "tsp": "작은술", "g
            "lb": "파운드", "oz": "온스", "piece": "개", "pieces": "개", "": "개", "stalk": "대",
            "stalks": "대", "pack": "봉지", "packet": "봉지", "sheets": "장", "sheet": "장",
            "cloves": "쪽", "clove": "쪽", "leaves": "장", "pinch": "꼬집", "can": "캔",
-           "liter": "L", "liters": "L", "ml": "ml"}
+           "liter": "L", "liters": "L", "ml": "ml", "handful": "줌"}
 UI_KO = {"a pinch": "조금", "Show less": "접기", "Show all ingredients": "재료 전부 보기",
          "Close": "닫기", "More": "더 보기", "Remove from favorites": "저장 취소",
          "Save recipe": "레시피 저장", "Pause": "일시정지", "Resume": "계속",

@@ -1,0 +1,352 @@
+{
+  "id": "tteokguk",
+  "category": "soups-stews",
+  "illustration": "assets/illust/tteokguk-hero.png",
+  "base_servings": 3,
+  "prep_minutes": 30,
+  "cook_minutes": 45,
+  "rest_minutes": 0,
+  "difficulty": 2,
+  "tags": [
+    "New Year's Day soup",
+    "No bone broth",
+    "Anchovy & kelp broth",
+    "Beef brisket"
+  ],
+  "about_dish": {
+    "preview": "Tteokguk is the rice cake soup Koreans eat on New Year's morning, made here without bone broth.",
+    "full": "Tteokguk is the rice cake soup Koreans eat on New Year's morning, here made without hours of bone broth. A quick broth of kelp, anchovies and dried shrimp brings the deep savory taste, and beef brisket stir-fried with mirin, soup soy sauce and garlic makes it rich. Thin egg strips and seaweed go on top."
+  },
+  "nutrition": {
+    "kcal": 660,
+    "fat_g": 21,
+    "carbs_g": 83,
+    "protein_g": 35
+  },
+  "source": {
+    "inspired_by": "Chef Kim Dae-seok's beef tteokguk without bone broth (김대석 셰프TV, uploaded 2025-12-27); picked by Jade for New Year's Day on 2026-12-26",
+    "links": [
+      "https://www.youtube.com/watch?v=seNRb0tZheY"
+    ],
+    "picked": "2026-12-26"
+  },
+  "ingredients": [
+    {
+      "quantity": 500,
+      "unit": "g",
+      "name": {
+        "en": "Sliced rice cakes for tteokguk",
+        "kr": "떡국떡"
+      },
+      "img": "rice-cake-oval",
+      "note": {
+        "en": "the thin oval slices; soak them in water first"
+      }
+    },
+    {
+      "quantity": 350,
+      "unit": "g",
+      "name": {
+        "en": "Beef brisket (yangji)",
+        "kr": "소고기 양지"
+      },
+      "img": "beef-brisket",
+      "note": {
+        "en": "cut into small thin pieces; ask the butcher to slice it"
+      }
+    },
+    {
+      "quantity": 2,
+      "unit": "tbsp",
+      "name": {
+        "en": "Mirin (mat-sul)",
+        "kr": "미림"
+      },
+      "img": "cooking-wine",
+      "note": {
+        "en": "rice cooking wine; it takes away the meaty smell"
+      }
+    },
+    {
+      "quantity": 1,
+      "unit": "tbsp",
+      "name": {
+        "en": "Soup soy sauce (guk-ganjang)",
+        "kr": "국간장"
+      },
+      "img": "soup-soy-sauce",
+      "note": {
+        "en": "the light, salty Korean soy sauce for soups"
+      }
+    },
+    {
+      "quantity": 1,
+      "unit": "tbsp",
+      "name": {
+        "en": "Minced garlic",
+        "kr": "다진 마늘"
+      },
+      "img": "garlic-minced",
+      "note": {
+        "en": "a light spoonful"
+      }
+    },
+    {
+      "quantity": 1600,
+      "unit": "ml",
+      "name": {
+        "en": "Water",
+        "kr": "물"
+      },
+      "img": "water",
+      "note": {
+        "en": "about 6¾ cups, for the broth"
+      }
+    },
+    {
+      "quantity": 10,
+      "unit": "g",
+      "name": {
+        "en": "Dried kelp (dasima)",
+        "kr": "다시마"
+      },
+      "img": "dried-kelp",
+      "note": {
+        "en": "about one palm-size piece"
+      }
+    },
+    {
+      "quantity": 1,
+      "unit": "handful",
+      "name": {
+        "en": "Large dried anchovies for broth",
+        "kr": "국물용 멸치"
+      },
+      "img": "dried-anchovies"
+    },
+    {
+      "quantity": 0.5,
+      "unit": "handful",
+      "name": {
+        "en": "Dried shrimp",
+        "kr": "건새우"
+      },
+      "img": "dried-shrimp"
+    },
+    {
+      "quantity": 0.25,
+      "unit": "tsp",
+      "name": {
+        "en": "Salt",
+        "kr": "소금"
+      },
+      "img": "salt",
+      "note": {
+        "en": "the chef used about ⅓ spoon; add more to taste"
+      }
+    },
+    {
+      "quantity": 0.5,
+      "unit": "stalk",
+      "name": {
+        "en": "Green onion",
+        "kr": "대파"
+      },
+      "img": "green-onion"
+    },
+    {
+      "quantity": 0.25,
+      "unit": "",
+      "name": {
+        "en": "Onion",
+        "kr": "양파"
+      },
+      "img": "yellow-onion"
+    },
+    {
+      "quantity": 0.75,
+      "unit": "tbsp",
+      "name": {
+        "en": "Sesame oil",
+        "kr": "참기름"
+      },
+      "img": "sesame-oil",
+      "note": {
+        "en": "a little less than 1 tbsp"
+      }
+    },
+    {
+      "quantity": 1,
+      "unit": "pinch",
+      "name": {
+        "en": "Toasted sesame seeds",
+        "kr": "통깨"
+      },
+      "img": "sesame-seeds"
+    },
+    {
+      "quantity": 2,
+      "unit": "",
+      "name": {
+        "en": "Eggs",
+        "kr": "달걀"
+      },
+      "img": "egg",
+      "note": {
+        "en": "for the yellow and white egg strips on top"
+      }
+    },
+    {
+      "quantity": 1,
+      "unit": "sheet",
+      "name": {
+        "en": "Roasted seaweed (gim)",
+        "kr": "김"
+      },
+      "img": "gim",
+      "note": {
+        "en": "for the topping"
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Tteokguk",
+      "title_sub": "떡국 · Beef Rice Cake Soup",
+      "story": "Tteokguk is what my family eats first thing on New Year's Day; the saying goes that you're a year older once you finish a bowl. I always thought a good one needed a pot of bone broth simmering all night. This version gets its depth in twelve minutes from kelp, anchovies and a little dried shrimp, and nobody at the table could tell.",
+      "steps": [
+        {
+          "text": "Put the rice cakes {rice-cake-oval} in a bowl of cold water and let them soak for 30 minutes. They are ready when they feel soft and bendy, not hard.",
+          "img": "assets/illust/steps/tteokguk-step-1.png",
+          "timer_minutes": 30
+        },
+        {
+          "text": "Bring the water {water} to a boil in a pot over high heat. Warm the dried shrimp {dried-shrimp} in the microwave for 20 seconds so they smell less fishy. Add the kelp {dried-kelp}, anchovies {dried-anchovies} and shrimp to the boiling water.",
+          "img": "assets/illust/steps/tteokguk-step-2.png"
+        },
+        {
+          "text": "Turn the heat down to medium-low and let the broth simmer for 12 minutes. It is ready when it turns a light gold color.",
+          "img": "assets/illust/steps/tteokguk-step-3.png",
+          "timer_minutes": 12
+        },
+        {
+          "text": "While the broth simmers, spread the beef {beef-brisket} on a plate, cover it with a paper towel and press so the towel soaks up the blood, about 5 minutes. This keeps the soup from smelling gamey.",
+          "img": "assets/illust/steps/tteokguk-step-4.png",
+          "timer_minutes": 5
+        },
+        {
+          "text": "Heat a second pot over medium heat. Add the beef {beef-brisket}, mirin {cooking-wine}, soup soy sauce {soup-soy-sauce} and minced garlic {garlic-minced}. Stir-fry for about 3½ minutes, until no red is left on the beef and a little juice pools in the pot.",
+          "img": "assets/illust/steps/tteokguk-step-5.png",
+          "timer_minutes": 3.5
+        },
+        {
+          "text": "Set a strainer over the beef pot and pour the broth through it. Throw away the kelp, anchovies and shrimp. Cover the pot and turn the heat to high. When it boils, about 3 minutes, turn it down to medium-low and simmer for 20 minutes, until the beef is tender when you bite a piece.",
+          "img": "assets/illust/steps/tteokguk-step-6.png",
+          "timer_minutes": 20
+        },
+        {
+          "text": "Pour the soaked rice cakes {rice-cake-oval} into a colander and let the water drain away.",
+          "img": "assets/illust/steps/tteokguk-step-7.png"
+        },
+        {
+          "text": "Add the rice cakes {rice-cake-oval} to the pot and turn the heat up to high. When it boils again, about 2 minutes, taste the broth and add the salt {salt}. Add a little more if it still tastes mild.",
+          "img": "assets/illust/steps/tteokguk-step-8.png",
+          "timer_minutes": 2
+        },
+        {
+          "text": "Thinly slice the green onion {green-onion} and the onion {yellow-onion}, add them to the pot and stir once. Cover and boil for 5 minutes on medium-high, until the rice cakes are soft all the way through and float.",
+          "img": "assets/illust/steps/tteokguk-step-9.png",
+          "timer_minutes": 5
+        },
+        {
+          "text": "While it boils, make the toppings. Toast the seaweed {gim} for a few seconds over a low flame or in a dry pan until crisp, then cut it into thin strips. Split the eggs {egg} into yolks and whites, cook each into a thin sheet in a lightly oiled pan over low heat, about 1 minute a side, and slice into thin strips.",
+          "img": "assets/illust/steps/tteokguk-step-10.png"
+        },
+        {
+          "text": "Turn off the heat. Stir in the sesame oil {sesame-oil}, then rub the sesame seeds {sesame-seeds} between your fingers as you drop them in, so they smell nutty. Stir once.",
+          "img": "assets/illust/steps/tteokguk-step-11.png"
+        },
+        {
+          "text": "Ladle the soup into bowls. Top each bowl with the egg strips and a little pile of seaweed strips on one side. Serve hot.",
+          "img": "assets/illust/steps/tteokguk-step-12.png"
+        }
+      ],
+      "mistakes": [
+        "Adding the rice cakes too early. They go in only after the beef is tender, so they stay chewy instead of turning mushy.",
+        "Skipping the paper towel on the beef. Drawing out the blood first keeps the broth clear and free of a gamey smell.",
+        "Cooking the sesame oil. Add it after the heat is off, so its nutty smell stays in the soup."
+      ]
+    },
+    "ko": {
+      "title": "떡국",
+      "title_sub": "Tteokguk",
+      "tags": [
+        "새해 첫날 떡국",
+        "사골 없이",
+        "멸치·다시마 육수",
+        "소고기 양지"
+      ],
+      "about_dish": {
+        "preview": "새해 아침에 먹는 떡국을 사골 국물 없이 끓여요.",
+        "full": "새해 아침에 먹는 떡국을 사골 국물 없이 끓여요. 다시마, 멸치, 건새우로 12분 만에 낸 육수가 깊은 감칠맛을 내고, 미림, 국간장, 마늘로 볶은 양지가 국물을 진하게 해요. 위에는 지단과 김을 올려요."
+      },
+      "steps": [
+        {
+          "text": "떡국떡 {rice-cake-oval}을 찬물에 담가 30분 불려요. 떡이 말랑하게 휘어지면 돼요.",
+          "img": "assets/illust/steps/tteokguk-step-1.png",
+          "timer_minutes": 30
+        },
+        {
+          "text": "냄비에 물 {water}을 붓고 센불로 끓여요. 건새우 {dried-shrimp}는 전자레인지에 20초 돌려 비린내를 줄여요. 물이 끓으면 다시마 {dried-kelp}, 멸치 {dried-anchovies}, 건새우를 넣어요.",
+          "img": "assets/illust/steps/tteokguk-step-2.png"
+        },
+        {
+          "text": "중약불로 줄여 12분 끓여 육수를 내요. 국물이 연한 금빛이 되면 돼요.",
+          "img": "assets/illust/steps/tteokguk-step-3.png",
+          "timer_minutes": 12
+        },
+        {
+          "text": "육수가 끓는 동안 양지 {beef-brisket}를 접시에 펼치고 키친타월을 덮어 꾹 눌러 핏물을 5분쯤 빼요. 그래야 국물에서 잡내가 덜 나요.",
+          "img": "assets/illust/steps/tteokguk-step-4.png",
+          "timer_minutes": 5
+        },
+        {
+          "text": "다른 냄비를 중불에 올려요. 양지 {beef-brisket}, 미림 {cooking-wine}, 국간장 {soup-soy-sauce}, 다진 마늘 {garlic-minced}을 넣고 3분 30초쯤 볶아요. 고기에 빨간 부분이 없어지고 바닥에 국물이 살짝 생기면 돼요.",
+          "img": "assets/illust/steps/tteokguk-step-5.png",
+          "timer_minutes": 3.5
+        },
+        {
+          "text": "고기 냄비 위에 체를 받치고 육수를 부어요. 다시마, 멸치, 새우는 건져 버려요. 뚜껑을 닫고 센불로 올려요. 3분쯤 지나 끓어오르면 중약불로 줄여 20분 끓여요. 고기를 하나 먹어 보고 부드러우면 돼요.",
+          "img": "assets/illust/steps/tteokguk-step-6.png",
+          "timer_minutes": 20
+        },
+        {
+          "text": "불린 떡을 체에 쏟아 물기를 빼요.",
+          "img": "assets/illust/steps/tteokguk-step-7.png"
+        },
+        {
+          "text": "떡 {rice-cake-oval}을 넣고 센불로 올려요. 2분쯤 지나 다시 끓어오르면 국물 맛을 보고 소금 {salt}으로 간해요. 싱거우면 조금 더 넣어요.",
+          "img": "assets/illust/steps/tteokguk-step-8.png",
+          "timer_minutes": 2
+        },
+        {
+          "text": "대파 {green-onion}와 양파 {yellow-onion}를 얇게 채 썰어 넣고 한 번 저어요. 뚜껑을 닫고 중강불에서 5분 끓여요. 떡이 속까지 말랑해지고 떠오르면 돼요.",
+          "img": "assets/illust/steps/tteokguk-step-9.png",
+          "timer_minutes": 5
+        },
+        {
+          "text": "끓는 동안 고명을 만들어요. 김 {gim}은 약불이나 마른 팬에 몇 초 구워 바삭해지면 가늘게 채 썰어요. 달걀 {egg}은 노른자와 흰자를 나눠, 기름을 살짝 두른 팬에 약불로 한 면에 1분쯤씩 얇게 부치고 가늘게 채 썰어요.",
+          "img": "assets/illust/steps/tteokguk-step-10.png"
+        },
+        {
+          "text": "불을 꺼요. 참기름 {sesame-oil}을 넣고, 통깨 {sesame-seeds}는 손가락으로 비벼 고소한 향이 나게 넣어요. 한 번 저어요.",
+          "img": "assets/illust/steps/tteokguk-step-11.png"
+        },
+        {
+          "text": "그릇에 담고 지단을 올린 뒤 김가루를 한쪽에 조금 얹어요. 뜨거울 때 드세요.",
+          "img": "assets/illust/steps/tteokguk-step-12.png"
+        }
+      ]
+    }
+  }
+}

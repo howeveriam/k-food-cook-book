@@ -7,6 +7,10 @@
   "original": "assets/illust/ingredients/codex/bay-leaves.png",
   "web": "assets/ingredients/web/bay-leaves.d6825b12.webp"
  },
+ "beef-brisket": {
+  "original": "assets/illust/ingredients/codex/beef-brisket.png",
+  "web": "assets/ingredients/web/beef-brisket.21532fea.webp"
+ },
  "beef-short-ribs-braise": {
   "original": "assets/illust/ingredients/codex/beef-short-ribs-braise.png",
   "web": "assets/ingredients/web/beef-short-ribs-braise.7dc3817e.webp"
@@ -51,6 +55,18 @@
   "original": "assets/illust/ingredients/codex/doenjang.png",
   "web": "assets/ingredients/web/doenjang.e3c6f8ee.webp"
  },
+ "dried-anchovies": {
+  "original": "assets/illust/ingredients/codex/dried-anchovies.png",
+  "web": "assets/ingredients/web/dried-anchovies.1a1d4acc.webp"
+ },
+ "dried-kelp": {
+  "original": "assets/illust/ingredients/codex/dried-kelp.png",
+  "web": "assets/ingredients/web/dried-kelp.ada05ef5.webp"
+ },
+ "dried-shrimp": {
+  "original": "assets/illust/ingredients/codex/dried-shrimp.png",
+  "web": "assets/ingredients/web/dried-shrimp.148a4ad0.webp"
+ },
  "egg": {
   "original": "assets/illust/ingredients/codex/egg.png",
   "web": "assets/ingredients/web/egg.d7c59113.webp"
@@ -66,6 +82,10 @@
  "garlic-minced": {
   "original": "assets/illust/ingredients/codex/garlic-minced.png",
   "web": "assets/ingredients/web/garlic-minced.c8d91ec3.webp"
+ },
+ "gim": {
+  "original": "assets/illust/ingredients/codex/gim.png",
+  "web": "assets/ingredients/web/gim.c9871de1.webp"
  },
  "ginger": {
   "original": "assets/illust/ingredients/codex/ginger.png",
@@ -139,13 +159,25 @@
   "original": "assets/illust/ingredients/codex/red-chili.png",
   "web": "assets/ingredients/web/red-chili.089786b3.webp"
  },
+ "rice-cake-oval": {
+  "original": "assets/illust/ingredients/codex/rice-cake-oval.png",
+  "web": "assets/ingredients/web/rice-cake-oval.1493df61.webp"
+ },
  "rice-cake-wheat": {
   "original": "assets/illust/ingredients/codex/rice-cake-wheat.png",
   "web": "assets/ingredients/web/rice-cake-wheat.750097df.webp"
  },
+ "salt": {
+  "original": "assets/illust/ingredients/codex/salt.png",
+  "web": "assets/ingredients/web/salt.8692da13.webp"
+ },
  "sesame-oil": {
   "original": "assets/illust/ingredients/codex/sesame-oil.png",
   "web": "assets/ingredients/web/sesame-oil.5314db63.webp"
+ },
+ "sesame-seeds": {
+  "original": "assets/illust/ingredients/codex/sesame-seeds.png",
+  "web": "assets/ingredients/web/sesame-seeds.d96deff2.webp"
  },
  "shiitake": {
   "original": "assets/illust/ingredients/codex/shiitake-v3.png",
@@ -154,6 +186,10 @@
  "soft-tofu": {
   "original": "assets/illust/ingredients/codex/soft-tofu.png",
   "web": "assets/ingredients/web/soft-tofu.18e1370d.webp"
+ },
+ "soup-soy-sauce": {
+  "original": "assets/illust/ingredients/codex/soup-soy-sauce.png",
+  "web": "assets/ingredients/web/soup-soy-sauce.b97eb077.webp"
  },
  "soy-sauce": {
   "original": "assets/illust/ingredients/codex/soy-sauce.png",
