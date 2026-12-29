@@ -45,7 +45,7 @@
 | perilla-leaves | Perilla leaves (kkaennip) | 깻잎 | jjukkumi-samgyeopsal |
 | oyster-sauce | Oyster sauce | 굴소스 | jjukkumi-samgyeopsal |
 | chili-flakes | Chili flakes (gochugaru) | 고추가루 | jjukkumi-samgyeopsal |
-| gochujang | Gochujang (red chili paste) | 고추장 | jjukkumi-samgyeopsal |
+| gochujang | Gochujang (red chili paste) | 고추장 | jjukkumi-samgyeopsal, tuna-sundubu |
 ---
 | beef-short-ribs-braise | Beef short ribs (braising cut) | 찜용 소갈비 | sogalbi-jjim |
 | pine-mushroom | Pine mushrooms (songi) | 송이버섯 | sogalbi-jjim |
@@ -61,6 +61,7 @@
 | fish-cake-sheet | Fish cake sheets | 사각 어묵 | rabokki |
 | green-onion | Green onion | 대파 | rabokki, tteokguk |
 | canned-tuna | Canned tuna | 참치캔 | tuna-sundubu |
+| tuna-fish-sauce | Tuna fish sauce (chamchi-aekjeot) | 참치액젓 | tuna-sundubu |
 | soft-tofu | Soft tofu (sundubu) | 순두부 | tuna-sundubu |
 | zucchini | Korean zucchini (aehobak) | 애호박 | tuna-sundubu |
 | cooking-oil | Cooking oil | 식용유 | tuna-sundubu |
